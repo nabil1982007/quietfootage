@@ -2,6 +2,15 @@
 
 Plain HTML, one CSS file, no JavaScript, no build step, no framework. Upload the folder as it is.
 
+## Editing a page yourself, from the browser
+
+1. Open the repo page at github.com/nabil1982007/quietfootage and click the file you want to change, for example `index.html`.
+2. Click the pencil icon at the top right of the file.
+3. Make your edit, then click **Commit changes** at the bottom (keep the branch on `main`).
+4. Wait about a minute. https://quietfootage.com updates on its own.
+
+Nothing to install. If a change goes wrong, open the file's **History** and revert it the same way.
+
 ## What is in here
 
 ```

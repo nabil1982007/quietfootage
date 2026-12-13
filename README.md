@@ -82,6 +82,10 @@ Two known limits of static hosting to be aware of:
 
 Each article prints the date its numbers were read. When a vendor changes a price, edit the figure, change the "Last updated" date in the byline and in the sources note, and add the new date to `sitemap.xml` `lastmod`. Do not update a number without updating the date.
 
+## Traffic stats
+
+Every page ends with a small Cloudflare Web Analytics beacon (free, cookie-free, no banner). It is the only script on the site. To see visits, open the Cloudflare dashboard, then Analytics > Web analytics > quietfootage.com. Removing that script stops the stats.
+
 ## Ads
 
 `privacy.html` already contains Google's required wording for advertising cookies, taken from the AdSense help page "Required content" (`https://support.google.com/adsense/answer/1348695`): the three bullets on third-party vendors, Google's advertising cookies, and opting out through Ads Settings or aboutads.info. The section on other ad networks is written to be filled in if a second network is ever added. No ad code is in the pages yet.

@@ -71,6 +71,15 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 footer.site{border-top:1px solid var(--rule);padding:1.4rem 0 2.4rem;font-size:.88rem;color:var(--muted)}
 footer.site nav{display:flex;flex-wrap:wrap;gap:.3rem .9rem;margin-bottom:.7rem}
 footer.site a{color:var(--muted)}
+/* support button: quiet by design, not an ad */
+p.support{margin:0 0 1rem}
+a.support-btn{display:inline-block;border:1px solid var(--rule);border-radius:.45rem;padding:.45rem .9rem;font-size:.9rem;color:var(--muted);text-decoration:none}
+a.support-btn:hover,a.support-btn:focus{color:var(--fg);border-color:var(--muted);text-decoration:none}
+a.support-btn:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+footer.site p.support{margin:0 0 .9rem}
+footer.site a.support-btn{font-size:.85rem;padding:.35rem .75rem}
+a.support-btn.support-btn-lg{font-size:1rem;padding:.6rem 1.1rem;color:var(--fg)}
+
 code{font-family:var(--mono);font-size:.9em;background:var(--card);padding:.1em .3em;border-radius:.2em;overflow-wrap:anywhere}
 .hero{margin-bottom:1.4rem}
 .hero p:last-child{margin-bottom:0}

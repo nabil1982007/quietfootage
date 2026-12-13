@@ -135,3 +135,12 @@ footer.site nav a.fb:hover,footer.site nav a.fb:focus{color:var(--fg)}
   main>.wrap{box-shadow:none;border:0;padding:0;max-width:none}
   body{background:none}
 }
+
+/* facebook link in the header, immediately left of the Support pill */
+a.fb-nav{position:relative;display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;margin-left:auto;margin-right:.15rem;color:var(--muted);text-decoration:none}
+a.fb-nav::after{content:"";position:absolute;inset:-13px;border-radius:.5rem}
+a.fb-nav svg{width:18px;height:18px;fill:currentColor;display:block}
+a.fb-nav:hover,a.fb-nav:focus{color:var(--fg)}
+a.fb-nav:focus-visible{outline-offset:6px;border-radius:.45rem}
+a.support-btn.support-btn-nav{margin-left:0}
+@media (max-width:43.99rem){ a.fb-nav{order:2} }

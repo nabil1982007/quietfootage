@@ -92,6 +92,9 @@ footer.site a.support-btn{font-size:.84rem;padding:.38rem .85rem;color:var(--gre
 footer.site a.support-btn:hover,footer.site a.support-btn:focus{color:var(--green);background:var(--green-tile);border-color:var(--green)}
 a.support-btn.support-btn-lg{font-size:.98rem;padding:.62rem 1.25rem;color:#fff;background:var(--blue);border-color:var(--blue)}
 a.support-btn.support-btn-lg:hover,a.support-btn.support-btn-lg:focus{color:#fff;background:var(--blue);border-color:var(--blue);filter:brightness(1.1)}
+figure.shot{margin:1.6rem 0 0}
+figure.shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:.7rem;background:var(--tile)}
+figure.shot figcaption{margin-top:.55rem;font-size:.85rem;line-height:1.45;color:var(--muted)}
 footer.site{padding:0 0 2.2rem;font-size:.88rem;color:var(--muted)}
 footer.site .wrap{max-width:min(44rem,calc(100% - 1.75rem));padding:0 .1rem}
 footer.site nav{display:flex;flex-wrap:wrap;gap:.3rem .9rem;margin:0 0 .9rem}

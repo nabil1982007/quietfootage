@@ -20,7 +20,24 @@ body{
 .wrap{max-width:44rem;margin:0 auto;padding:0 1.1rem}
 a{color:var(--link);text-decoration-thickness:.08em;text-underline-offset:.15em}
 a:hover{text-decoration-thickness:.14em}
-header.site{border-bottom:1px solid var(--rule);padding:.9rem 0 .7rem}
+/* sticky header: stays in flow, so nothing jumps when it sticks */
+header.site{
+  position:sticky; top:0; z-index:20;
+  border-bottom:1px solid var(--rule);
+  padding:.7rem 0 .6rem;
+  background:var(--bg);
+}
+/* a little translucency so the rule reads as a soft edge, still opaque enough for text */
+@supports (backdrop-filter:blur(8px)){
+  header.site{
+    background:color-mix(in srgb,var(--bg) 88%,transparent);
+    -webkit-backdrop-filter:saturate(1.1) blur(10px);
+    backdrop-filter:saturate(1.1) blur(10px);
+  }
+}
+/* keep anchor targets clear of the sticky header */
+html{scroll-padding-top:5rem}
+h1,h2,h3,h4,[id]{scroll-margin-top:5rem}
 header.site .wrap{display:flex;flex-wrap:wrap;align-items:baseline;gap:.35rem 1rem}
 .brand{font-weight:700;letter-spacing:.01em;font-size:1.05rem;text-decoration:none;color:var(--fg)}
 .brand span{color:var(--accent)}
@@ -58,10 +75,20 @@ code{font-family:var(--mono);font-size:.9em;background:var(--card);padding:.1em 
 .hero{margin-bottom:1.4rem}
 .hero p:last-child{margin-bottom:0}
 .skip{position:absolute;left:-9999px}
-.skip:focus{left:1rem;top:1rem;background:var(--bg);padding:.5rem;z-index:9}
+.skip:focus{left:1rem;top:1rem;background:var(--bg);padding:.5rem;z-index:30}
 /* tables may use more width than the text column on large screens */
+@media print{
+  header.site{position:static;background:none;backdrop-filter:none}
+}
 @media (min-width:52rem){
   .table-wrap{margin-left:-3.5rem;margin-right:-3.5rem}
+}
+@media (max-width:43.99rem){
+  header.site{padding:.55rem 0 .5rem}
+  header.site .wrap{gap:.15rem .9rem}
+  nav.main{gap:.25rem .85rem;font-size:.92rem}
+  html{scroll-padding-top:4.6rem}
+  h1,h2,h3,h4,[id]{scroll-margin-top:4.6rem}
 }
 @media (min-width:44rem){
   body{font-size:1.09rem}

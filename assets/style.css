@@ -144,3 +144,10 @@ a.fb-nav:hover,a.fb-nav:focus{color:var(--fg)}
 a.fb-nav:focus-visible{outline-offset:6px;border-radius:.45rem}
 a.support-btn.support-btn-nav{margin-left:0}
 @media (max-width:43.99rem){ a.fb-nav{order:2} }
+
+/* sections index and section jump links */
+.sections{display:grid;gap:.9rem;grid-template-columns:1fr;margin:0 0 1.2rem}
+.sections .card{margin-bottom:0}
+@media (min-width:44rem){.sections{grid-template-columns:1fr 1fr}}
+p.jump{font-size:.92rem;color:var(--muted);margin:.1rem 0 1.5rem}
+p.empty{font-size:.92rem;color:var(--muted);margin:0 0 1.7rem}

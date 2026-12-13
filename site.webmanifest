@@ -1,7 +1,7 @@
 {
   "name": "Quiet Footage",
   "short_name": "Quiet Footage",
-  "description": "What AI video tools really cost.",
+  "description": "AI tools, tech news and plain-English explainers, with the date on every source.",
   "start_url": "./",
   "scope": "./",
   "display": "browser",

@@ -103,6 +103,9 @@ footer.site .wrap{max-width:min(44rem,calc(100% - 1.75rem));padding:0 .1rem}
 footer.site nav{display:flex;flex-wrap:wrap;gap:.3rem .9rem;margin:0 0 .9rem}
 footer.site a{color:var(--muted)}
 footer.site p.support{margin:0 0 1rem}
+footer.site nav a.fb{display:inline-flex;align-self:center;align-items:center;color:var(--muted)}
+footer.site nav a.fb svg{width:16px;height:16px;fill:currentColor;display:block}
+footer.site nav a.fb:hover,footer.site nav a.fb:focus{color:var(--fg)}
 .skip{position:absolute;left:-9999px}
 .skip:focus{left:1rem;top:1rem;background:var(--surface);color:var(--fg);padding:.55rem .85rem;border-radius:.6rem;box-shadow:var(--shadow);z-index:30}
 @media (max-width:43.99rem){

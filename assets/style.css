@@ -44,6 +44,8 @@ header.site .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem .9rem
 .brand{font-weight:700;font-size:1.02rem;letter-spacing:-.01em;text-decoration:none;color:var(--fg)}
 .brand span{color:var(--link)}
 .brand-mark{display:inline-block;width:22px;height:22px;vertical-align:-.28em;margin-right:.4rem}
+.brand-mark .mk-frame{stroke:var(--mark-blue,#2563eb)}
+.brand-mark .mk-dot{fill:var(--mark-green,#0a7d4f)}
 nav.main{display:flex;flex-wrap:wrap;align-items:center;gap:.1rem .25rem;font-size:.9rem}
 nav.main a{color:var(--muted);text-decoration:none;padding:.22rem .45rem;border-radius:var(--pill)}
 nav.main a:hover{color:var(--fg);background:var(--tile)}

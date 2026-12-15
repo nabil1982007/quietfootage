@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A used RTX 3090 at home against the same card rented by the hour - Quiet Footage</title>
+<meta name="description" content="Runpod rents an RTX 3090 for $0.50 an hour. A used one costs about $700, plus electricity. Here is the break-even, in hours of generation per day, and the two inputs that flip it.">
+<link rel="canonical" href="https://quietfootage.com/articles/used-gpu-cost-per-hour-vs-cloud.html">
+<link rel="stylesheet" href="../assets/style.css?v=20261213f">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141d2e" media="(prefers-color-scheme: dark)">
+<meta property="og:site_name" content="Quiet Footage">
+<meta property="og:type" content="article">
+<meta property="og:title" content="A used RTX 3090 at home against the same card rented by the hour - Quiet Footage">
+<meta property="og:description" content="Runpod rents an RTX 3090 for $0.50 an hour. A used one costs about $700, plus electricity. Here is the break-even, in hours of generation per day, and the two inputs that flip it.">
+<meta property="og:url" content="https://quietfootage.com/articles/used-gpu-cost-per-hour-vs-cloud.html">
+<meta property="og:image" content="https://quietfootage.com/assets/og-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Quiet Footage">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="A used RTX 3090 at home against the same card rented by the hour - Quiet Footage">
+<meta name="twitter:description" content="Runpod rents an RTX 3090 for $0.50 an hour. A used one costs about $700, plus electricity. Here is the break-even, in hours of generation per day, and the two inputs that flip it.">
+<meta name="twitter:image" content="https://quietfootage.com/assets/og-1200x630.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><svg class="brand-mark" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path class="mk-frame" d="M14.6 3H7.6A4.6 4.6 0 0 0 3 7.6v8.8A4.6 4.6 0 0 0 7.6 21h8.8a4.6 4.6 0 0 0 4.6-4.6V9.4" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/><circle class="mk-dot" cx="18.4" cy="5.6" r="3.2" fill="#0a7d4f"/></svg>Quiet <span>Footage</span></a>
+    <nav class="main" aria-label="Main">
+      <a href="../start-here.html">Start here</a>
+      <a href="index.html" aria-current="page">Articles</a>
+      <a href="../tools.html">Tools</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+    <a class="fb-nav" href="https://www.facebook.com/quiet.footage/" target="_blank" rel="noopener" aria-label="Quiet Footage on Facebook"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M15.12 5.32H17V2.14A26.11 26.11 0 0 0 14.26 2C11.45 2 9.53 3.72 9.53 6.88V9.4H6.6v3.56h2.93V22h3.6v-9.04h2.93l.44-3.56h-3.37V7.22c0-1.03.28-1.9 1.99-1.9z"/></svg></a>
+    <a class="support-btn support-btn-nav" href="https://paypal.me/mouhssinagri" target="_blank" rel="noopener">Support</a>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+    <h1>A used RTX 3090 at home against the same card rented by the hour</h1>
+    <p class="meta"><span>By Alex Alexander</span><span>Last updated 15 December 2026</span><span>Rental rates and electricity prices read on 15 December 2026</span></p>
+
+    <p class="lede">Runpod rents an RTX 3090 by the second for $0.50 an hour. A used one costs about $700 and draws real power. Same silicon on both sides, so for once the hourly comparison is honest: no "the cloud is faster" fudge, no benchmark I did not run. The question is only how many hours a day you use it.</p>
+
+    <figure class="shot">
+      <img src="../assets/shots/runpod-rtx3090-price.webp" alt="Runpod's GPU price list showing an RTX 3090 with 24 GB of VRAM, 125 GB of RAM and 16 vCPUs at $0.50 per hour, an RTX 4090 at $0.89 and an RTX A5000 at $0.27" width="1232" height="432" loading="lazy" decoding="async">
+      <figcaption>Runpod's GPU pricing page at runpod.io/pricing, captured 15 December 2026. Screenshot from Runpod's site, not from an account. Prices can change after that date.</figcaption>
+    </figure>
+
+    <h2>The only comparison that holds</h2>
+    <p>Comparing dollars per GPU hour across different cards is close to meaningless. An H100 rents for nine times what an RTX 3090 does, and an hour on it does several times the work, so the hourly rate on its own tells you nothing about which is cheaper per image, per token or per minute of video.</p>
+    <p>The 3090 against the 3090 is different. It is the same chip, the same 24 GB of memory, the same instruction set, and the same software stack. If a job takes an hour on your desk, it takes about an hour in the cloud, so the hourly rate can be compared directly. That is the comparison this piece makes, and it is the only one I would trust without running a benchmark.</p>
+
+    <h2>What the rental costs</h2>
+    <p>Runpod's price list, read on 15 December 2026, has an RTX 3090 with 24 GB of VRAM, 125 GB of system memory and 16 vCPUs at $0.50 an hour. Billing is per second, so a twenty-minute generation job costs about 17 cents, and an idle machine that is stopped costs nothing.</p>
+    <p>The rest of the same list, for context: an RTX A5000 at $0.27 an hour, an L4 at $0.69, an RTX 4090 at $0.89, an H100 PCIe at $2.89 and an H100 SXM at $4.39. Lambda's on-demand list, read the same day, has an A100 with 40 GB at $1.99 an hour, an A100 with 80 GB at $3.19, an H100 at $4.59 and a B200 at $7.69.</p>
+    <p>For $0.50 an hour you also get a machine around the card: 16 vCPUs, 125 GB of RAM, a fast network and somebody else's electricity bill. Those matter for video work, where decoding and encoding can bottleneck a home machine before the GPU does.</p>
+
+    <h2>What owning costs</h2>
+    <p>Three numbers decide it, and only one of them is published by a vendor.</p>
+    <ul>
+      <li>The card. A used RTX 3090 is the input I am least happy with. Sold listings move daily and I could not fetch a stable page to cite today, so I am pricing it at $700 as a stated assumption, and the table below shows what happens at $500 and $900. Treat the $700 as a scenario, not a quote.</li>
+      <li>Electricity. The U.S. average residential price was 18.17 cents per kilowatthour in September 2026, according to the Energy Information Administration's Electric Power Monthly, table 5.6.A. A machine with a 3090 under generation load draws roughly 450 watts at the wall, which is an assumption, not a measurement: 0.45 kW at 18.17 cents is about 8.2 cents an hour.</li>
+      <li>Depreciation. I assume the card is worth $250 after two years, so $450 of value is consumed over the period. Spread over the hours you actually use it, that is the number that decides everything.</li>
+    </ul>
+    <p>Two years is 730 days. If you generate for H hours a day, the card costs 450 divided by 730H per hour, and then you add the electricity.</p>
+
+    <h2>The break-even, in hours a day</h2>
+    <div class="table-wrap">
+      <table>
+        <caption>Owned cost per hour of generation against Runpod's $0.50 an hour, card at $700, resale at $250 after two years, 450 W at 18.17 cents per kWh.</caption>
+        <thead><tr><th>Hours of generation a day</th><th>Owned, per hour</th><th>Rented, per hour</th><th>Cheaper</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>$0.70</td><td>$0.50</td><td>Rented</td></tr>
+          <tr><td>2</td><td>$0.39</td><td>$0.50</td><td>Owned</td></tr>
+          <tr><td>3</td><td>$0.29</td><td>$0.50</td><td>Owned</td></tr>
+          <tr><td>4</td><td>$0.24</td><td>$0.50</td><td>Owned</td></tr>
+          <tr><td>8</td><td>$0.16</td><td>$0.50</td><td>Owned</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The break-even lands at about an hour and a half of generation a day, roughly 45 hours a month. Below that, renting the same card is cheaper, and it is cheaper by more than the table suggests, because renting also means no money tied up in a card that is losing value while it sits idle.</p>
+
+    <h2>The two inputs that flip it</h2>
+    <p>If the card goes into a machine you already own, the break-even is the 1.5 hours above. If you have to build the machine around it, add about $400 for a case, power supply, board, memory and processor, and the break-even moves to roughly three hours a day: the same $0.50 an hour is reached at 2.8 hours of daily use.</p>
+    <p>The card price moves it too, and more than people expect. At two hours a day, a $500 card that resells for $200 works out to $0.29 an hour, and a $900 card that resells for $300 works out to $0.49, which is the rental price to the cent. The difference between "half the price" and "no saving at all" is $400 of purchase price.</p>
+
+    <h2>What the hourly rate hides</h2>
+    <p>The rental side has costs the table does not show. Your files leave your machine, which rules it out for anything under a confidentiality agreement. A long job can be interrupted by a host going down, and while the per-second billing is fair, an interrupted job is still an interrupted job. And you are renting a container, not a desktop: no second monitor, no local models you keep loaded between jobs.</p>
+    <p>The owned side hides costs too. A card in a desktop is idle most of the day, and idle hardware still depreciates. Electricity is not the main expense at 8 cents an hour; the capital is. A used card bought at the top of a shortage can lose half its value in a year, which is a risk no rental contract carries.</p>
+
+    <h2>What I would do</h2>
+    <ul>
+      <li>Under an hour and a half of generation a day: rent the 3090. No capital, no depreciation, and you can pick a bigger card for the one job that needs it.</li>
+      <li>Over three hours a day, consistently, in a machine you already own: buy the card. The saving is real and it grows with use.</li>
+      <li>Between the two: rent, and revisit when you find yourself renting every day for a month.</li>
+      <li>Either way: rent once before buying. Two hours of the same card is a dollar, and it tells you how your actual workload behaves on it.</li>
+    </ul>
+    <p>I did not benchmark anything for this piece, and I have not run a 3090 against a rented 3090 side by side. The prices are published prices read today, the electricity price is the EIA's, and the card price, the power draw and the resale value are assumptions I have printed so you can replace them with yours.</p>
+
+    <h2>Sources</h2>
+    <ol class="sources">
+      <li>Runpod GPU pricing, RTX 3090 at $0.50 an hour: <a href="https://www.runpod.io/pricing" rel="nofollow noopener">https://www.runpod.io/pricing</a></li>
+      <li>Lambda on-demand GPU pricing: <a href="https://lambda.ai/pricing" rel="nofollow noopener">https://lambda.ai/pricing</a></li>
+      <li>U.S. Energy Information Administration, Electric Power Monthly, table 5.6.A, average price by end-use sector, September 2026: <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="nofollow noopener">eia.gov Electric Power Monthly</a></li>
+    </ol>
+    <p class="sources">Read on 15 December 2026, in US dollars. Card price of $700, resale of $250 after two years, and 450 W at the wall are stated assumptions, not vendor quotes or measurements. Electricity at 18.17 cents per kWh is the U.S. residential average for September 2026. Your own tariff and your own card price will move the break-even; the arithmetic is printed so you can redo it. Taxes excluded.</p>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <a href="../start-here.html">Start here</a>
+      <a href="index.html">Articles</a>
+      <a href="../tools.html">Tools</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+      <a href="../privacy.html">Privacy</a>
+      <a href="../affiliate-disclosure.html">Affiliate disclosure</a>
+      <a class="fb" href="https://www.facebook.com/quiet.footage/" target="_blank" rel="noopener" aria-label="Quiet Footage on Facebook"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M15.12 5.32H17V2.14A26.11 26.11 0 0 0 14.26 2C11.45 2 9.53 3.72 9.53 6.88V9.4H6.6v3.56h2.93V22h3.6v-9.04h2.93l.44-3.56h-3.37V7.22c0-1.03.28-1.9 1.99-1.9z"/></svg></a>
+    </nav>
+    <p class="support"><a class="support-btn" href="https://paypal.me/mouhssinagri" target="_blank" rel="noopener">Support this site</a></p>
+    <p>Quiet Footage. Written by Alex Alexander. AI tools, tech news and explainers, with the date on every source.</p>
+  </div>
+</footer>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "daa071bddea34c4da4d8467fe2f76224"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

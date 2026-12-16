@@ -37,7 +37,7 @@ Three placeholders are used across the site:
 
 | Placeholder | Where it goes | Appears |
 |---|---|---|
-| `Alex Alexander` | byline, footer, about page | every page |
+| `Alex` | byline, footer, about page | every page |
 | `contact@quietfootage.com` | contact address, mailto links | contact, about, privacy, start-here, affiliate disclosure, 404 |
 | `https://quietfootage.com` | canonical links, sitemap, robots.txt | every page plus sitemap.xml and robots.txt |
 
@@ -50,7 +50,8 @@ Check what is left:
 It prints every occurrence as `file line placeholder`, groups them by count, and exits 1 while anything remains. Replace them in one pass:
 
 ```sh
-grep -rl 'Alex Alexander' . | xargs sed -i 's|Alex Alexander|Your Name|g'
+grep -rl 'Written by Alex' . | xargs sed -i 's|Written by Alex|Written by Your Name|g'
+grep -rl '<span>By Alex</span>' . | xargs sed -i 's|<span>By Alex</span>|<span>By Your Name</span>|g'
 grep -rl 'contact@quietfootage.com'       . | xargs sed -i 's|contact@quietfootage.com|you@example.com|g'
 grep -rl 'https://quietfootage.com'    . | xargs sed -i 's|https://quietfootage.com|https://example.com|g'
 ```

@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Lists every unfilled {{PLACEHOLDER}} in the site.
+# Lists every unfilled placeholder in the site: {{...}}, [ADD: ...], TODO, TBD,
+# FIXME, XXX, [INSERT, [PLACEHOLDER and lorem ipsum.
 # Usage: ./check-placeholders.sh [directory]
 # Exit code 0 = nothing left to fill, 1 = placeholders remain.
 
@@ -7,9 +8,15 @@ set -uo pipefail
 
 dir="${1:-$(cd "$(dirname "$0")" && pwd)}"
 
-files=$(find "$dir" -type f \( -name '*.html' -o -name '*.xml' -o -name '*.txt' -o -name '*.css' -o -name '*.md' \) ! -name 'check-placeholders.sh')
+# One pattern, every marker. Markers are case-sensitive on purpose: a stray
+# "todo" in prose is not a placeholder, "TODO" in a draft is. The {{...}} rule
+# only matches ALL-CAPS markers such as {{NAME}} or {{SITE_URL}}, so the
+# templates' own Liquid tags ({{ page.title }}, {{ a.summary }}) are not hits.
+pattern='\{\{[ ]*[A-Z][A-Z0-9_ ]*[ ]*\}\}|\[ADD[: ]|\bTODO\b|\bTBD\b|\bFIXME\b|\bXXX\b|\[INSERT|\bPLACEHOLDER\b|[Ll]orem ipsum'
 
-hits=$(grep -Hno '{{[A-Z_]*}}' $files 2>/dev/null | sort -t: -k1,1 -k2,2n)
+files=$(find "$dir" -path '*/.git' -prune -o -type f \( -name '*.html' -o -name '*.xml' -o -name '*.txt' -o -name '*.css' -o -name '*.md' -o -name '*.yml' \) ! -name 'check-placeholders.sh' -print)
+
+hits=$(grep -Eno "$pattern" $files 2>/dev/null | sort -t: -k1,1 -k2,2n)
 
 if [ -z "$hits" ]; then
   echo "No placeholders left in $dir"
@@ -26,9 +33,8 @@ echo "----------------------------------------"
 total=$(echo "$hits" | wc -l | tr -d ' ')
 echo "Total: $total occurrence(s)"
 echo
-echo "By placeholder:"
-echo "$hits" | sed 's/.*:\({{.*}}\)/\1/' | sort | uniq -c | sort -rn | sed 's/^/  /'
+echo "By marker:"
+echo "$hits" | sed -E 's/^[^:]+:[0-9]+://' | sort | uniq -c | sort -rn | sed 's/^/  /'
 echo
-echo "Replace them all at once, for example:"
-echo "  grep -rl 'Alex Alexander' \"$dir\" | xargs sed -i 's|Alex Alexander|Your Name|g'"
+echo "A placeholder must be filled or the paragraph removed before this ships."
 exit 1

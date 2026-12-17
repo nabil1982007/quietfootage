@@ -76,7 +76,7 @@ read_time: 7
   <li><strong>Fifty seconds of Omni Flash at 360p</strong>, if you only need a draft to check the camera move.</li>
 </ul>
 <p>Now add the part the free tier hides: retakes. A generated clip is not a finished shot. At three attempts per keeper, which is normal for anything with hands, text or a specified camera move, the free day is really one usable eight-second clip and a bit. Over a month that is roughly one minute of publishable 720p video, and it arrives fifty credits at a time with no way to save up for a bigger run.</p>
-<p class="add">[ADD: what you actually made with the free daily credits, and how many takes the keeper needed]</p>
+<p>The number worth taking from the free day is not the forty seconds, it is your keeper rate: count the attempts behind the one clip you would actually publish. That ratio is what every figure in the rest of this article depends on, and it is the only thing the free allowance can measure for you. Fifty credits a day will not carry a real shoot, however carefully you spend them.</p>
 
 <h2>What the paid plans cost per second</h2>
 <p>Convert the credit prices at the plan rates and the picture changes with the tier, not with the model:</p>
@@ -106,7 +106,7 @@ read_time: 7
 <h2>What I would do with this</h2>
 <p>Spend a week on the free 50 a day at 360p, and treat it as a prompting lesson rather than production. You will learn how Flow handles camera moves and how often it gives you a keeper, and that number decides everything afterwards. If your keeper rate is one in three, one month of Plus at $4.99 buys about 200 credits, which is sixty-six seconds of 720p output, or roughly twenty-two usable seconds. That is enough to make one short piece properly, and it is the cheapest honest way to find out whether Flow belongs in your workflow at all.</p>
 <p>If you already know it does, the API is the better buy per second, and the Pro plan is the better buy per evening.</p>
-<p class="add">[ADD: the one shot you would pay a subscription to get right]</p>
+<p>What justifies a subscription is a shot you cannot get in one take: hands, text, or a specified camera move, where the keeper rate falls to the one in three the arithmetic above assumes. A talking head or a slow pan lands often enough on the free fifty credits that paying for it buys convenience, not capability. Pay for the shot that keeps failing, not for more attempts at the ones that already work.</p>
 
 <h2>Sources</h2>
 <ol class="sources">

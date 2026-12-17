@@ -79,7 +79,7 @@ read_time: 7
   <li><strong>Google Gemini 3.8 Flash TTS:</strong> about $0.14 per video today, $0.27 from January 2027.</li>
   <li><strong>Amazon Polly Neural:</strong> about $0.16 per video, with the first million characters each month free for a year.</li>
 </ul>
-<p class="add">[ADD: which voice you ended up using for the channel, and why you stayed with it]</p>
+<p>The comparison decides one thing: whether the voice is the product or the wallpaper. Under screen recordings and b-roll, the cheapest published rate wins and nobody watching will tell the difference. Where the voice carries the piece, the gap between a free plan with no commercial licence and a $6 month with one is the whole decision, and the per-video cost stops mattering.</p>
 
 <h2>Where the free tier runs out</h2>
 <ul>
@@ -93,7 +93,7 @@ read_time: 7
 <h2>What I would do</h2>
 <p>Use the free 10,000 credits to compare voices on your own script, which is the only way to hear whether a voice suits your writing. Then decide what the voice is worth. If it is a background narration under screen recordings, Polly Neural or Gemini Flash-Lite at under two cents a minute is the rational buy, and nobody watching will know. If the voice is the thing people come for, pay ElevenLabs $6 for the month you need it, because at that point the twenty cents a minute is the cheapest part of the production.</p>
 <p>What I would not do is publish on the free plan and hope the attribution rule goes unnoticed. It is written down in their help centre, and it is the kind of thing that surfaces the week a video starts working.</p>
-<p class="add">[ADD: the monthly amount you would pay for a voice you actually like]</p>
+<p>Put a number on the voice the way you would on any other input: the monthly price divided by the videos you will actually publish. One $6 month is a single video's worth of testing if you publish once, and cheap if you publish three. What does not work is carrying the subscription through months when nothing ships, while the free plan stays the honest place to compare voices, as long as the attribution rule is respected and the work is not commercial.</p>
 
 <h2>Sources</h2>
 <ol class="sources">

@@ -77,7 +77,7 @@ read_time: 6
   </table>
 </div>
 <p>Aleph 2.0 cannot be run even once on the free plan. That is not a bug; 140 credits is simply more than the free allowance holds. It is also the clearest illustration of how the free tier is shaped: the cheap image models let you play for a while, the expensive video model is out of reach, and the middle of the range is two clips.</p>
-<p class="add">[ADD: what you made with the 125 free credits, and whether the watermark was the thing that pushed you to pay]</p>
+<p>The honest way to read that table is as a test budget, not a trial of the product: two Gen-4.5 clips is enough to see how the model handles one camera move, and not enough to judge a scene. If the watermark is what stops you publishing the result, the free plan has already told you what it is for. It demonstrates how the model behaves; the paid month is where the licence question goes away.</p>
 
 <h2>What a real project costs</h2>
 <p>Take a thirty-second video made of five-second clips, which is the natural unit on Runway. That is six clips before retakes, and at three attempts per keeper it is eighteen generations. On Gen-4.5 that is 1,080 credits.</p>
@@ -100,7 +100,7 @@ read_time: 6
 <h2>What I would do with 125 credits</h2>
 <p>Spend them on one thing: three image generations and two Gen-4.5 clips, all on the same shot, so you learn how Runway handles a specific camera move. Ignore the image models; they are the cheapest thing on the page and the least informative. Then decide, with a real keeper rate in hand, whether the next month is worth $28.</p>
 <p>If you already know you need video and not images, skip the free plan's slow reveal and take one month of Standard at $12 on annual billing. 625 credits is five times the free allowance, the watermark goes, and you will learn more in a week than in a month of rationing 125.</p>
-<p class="add">[ADD: the monthly figure you would be comfortable spending on generation credits]</p>
+<p>Set the monthly figure from the work, not the other way round: count the keepers you need in a month, multiply by the credit cost of the model you would use, and that is the allowance you are buying. If the answer lands near 625 credits, Standard at $12 on annual billing covers it with room to spare. Above that, the $28 tier is the next honest step, and anything past it is volume you have not proved you will use.</p>
 
 <h2>Sources</h2>
 <ol class="sources">

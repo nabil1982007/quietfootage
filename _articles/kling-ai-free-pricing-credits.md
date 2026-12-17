@@ -24,7 +24,7 @@ read_time: 7
 </ul>
 <p>What you do get is a credit grant when you create an account, plus a monthly grant that returning users can claim by logging in. Kling does not print a fixed number for either on its plan page, and its membership FAQ says the amount and validity of free credits can change. Treat the free tier as a demo whose size you discover after signing in.</p>
 <p>If the video is going on a monetised channel, the watermark and the commercial-use restriction end the free tier long before the credits do.</p>
-<p class="add">[ADD: what a new Kling account gave you on signup — the credit amount, and how many clips that covered]</p>
+<p>Whatever the signup grant turns out to be, the useful number is not the credits, it is the clips: divide the grant by the credit cost of the setting you actually want, and that is the size of the demo. Do that before planning anything. The monthly grant returning users can claim is a separate allowance, the FAQ says both can change, and a grant that covers one 1080p clip covers several at 720p.</p>
 
 <h2 id="credit-rates">What a credit buys depends on three switches</h2>
 <p>Kling bills video by the second. The credit rate per second changes with resolution, native audio and voice control. From the VIDEO 3.0 model guide:</p>
@@ -93,7 +93,7 @@ read_time: 7
 <h2>What I would do with this</h2>
 <p>One month of Standard, used as a test: generate at 1080p with native audio, count how many attempts each keeper takes, and multiply. If your keeper rate is one in three, Standard holds eleven 5-second clips a month, not thirty-three. Then decide whether you want more credits or fewer switches, because turning off native audio and dropping to 720p halves the bill before you change plan.</p>
 <p>Move up a tier only when the next plan's credit allowance is cheaper than topping up inside the current one. Between Standard and Pro the credit gets 18% cheaper and the allowance grows 4.5 times; above Pro the discount flattens out and you are buying volume.</p>
-<p class="add">[ADD: which Kling plan you are on now, and what it costs you per finished video]</p>
+<p>The number that decides the plan is cost per finished clip, not cost per credit: monthly price divided by the credit allowance, multiplied by the credit cost of your setting, multiplied again by your keeper rate. At a keeper rate of one in three, a plan that looks generous is delivering a third of the clips its allowance suggests, and a cheaper-per-credit tier only wins once you are using the volume.</p>
 
 <h2>Related</h2>
 <p>The same arithmetic for other tools: <a href="runway-free-plan-credits.html">Runway's free plan and what 125 credits buy</a>, <a href="is-veo-3-free-google-flow.html">Google Flow's free credits and where Veo went</a>, and <a href="ai-video-cost-per-second.html">what AI video costs per second across seven tools</a>.</p>

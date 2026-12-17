@@ -74,45 +74,13 @@
     </div>
 
     <h2>Latest</h2>
-{%- assign latest = site.articles | sort: "date" | reverse -%}
-{%- for a in latest limit:5 %}
+{%- assign latest = site.articles | sort: "date" | reverse %}
+{%- for a in latest %}
     <div class="card">
       <h3><a href="{{ a.url | remove_first: '/' }}">{{ a.title }}</a></h3>
       <p>{{ a.summary }}</p>
     </div>
 {%- endfor %}
-    <div class="card">
-      <h3><a href="articles/what-a-token-is.html">What a token is, and how text turns into a bill</a></h3>
-      <p>One token is about four characters, output costs five times input, and the same summarising job ranges from $0.0002 to $0.019 depending on the model. The counters, in plain English.</p>
-    </div>
-    <div class="card">
-      <h3><a href="articles/used-gpu-cost-per-hour-vs-cloud.html">A used RTX 3090 at home against the same card rented by the hour</a></h3>
-      <p>Same silicon on both sides, so the hourly rate can be compared directly: $0.50 an hour rented against about $0.16 to $0.70 owned, depending on how many hours a day it actually runs.</p>
-    </div>
-    <div class="card">
-      <h3><a href="articles/tts-cost-per-finished-minute.html">What a finished minute of text to speech costs: ElevenLabs, Google and Amazon Polly</a></h3>
-      <p>Three vendors on one unit. Neural narration from Google or Amazon is about $0.016 a minute, the cheapest paid ElevenLabs minute is about $0.17, and the plan ladder decides what you actually pay.</p>
-    </div>
-    <div class="card">
-      <h3><a href="articles/kling-ai-free-pricing-credits.html">Kling AI free, pricing and credits: what a video really costs</a></h3>
-      <p>What the free tier actually gives you, what a credit is worth on each plan, and where the monthly allowance runs out. Prices read from Kling's own pages on 13 December 2026.</p>
-    </div>
-    <div class="card">
-      <h3><a href="articles/ai-video-cost-per-second.html">What AI video really costs per second</a></h3>
-      <p>Seven tools, their published rates, and the same math applied to each: dollars per second of output, then dollars per second you would actually keep.</p>
-    </div>
-    <div class="card">
-      <h3><a href="articles/is-veo-3-free-google-flow.html">Is Veo 3 free? What Google Flow actually gives you</a></h3>
-      <p>Fifty credits a day, what that buys at each resolution, and the state of Veo after the Gemini API previews were shut down.</p>
-    </div>
-    <div class="card">
-      <h3><a href="articles/runway-free-plan-credits.html">Runway free plan and credits: what 125 credits actually buy</a></h3>
-      <p>The one-time 125 credits, the watermark, and the credit cost of every model on Runway's own comparison table.</p>
-    </div>
-    <div class="card">
-      <h3><a href="articles/elevenlabs-free-tier-alternatives.html">ElevenLabs free tier and the free alternatives worth using</a></h3>
-      <p>What the free plan's licence allows, what a minute of speech costs on each plan, and three cheaper APIs with published rates.</p>
-    </div>
 
     <h2>How this site works</h2>
     <ul>

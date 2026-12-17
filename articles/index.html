@@ -52,98 +52,50 @@
     <p class="jump">Jump to <a href="#ai-tools">AI tools</a>, <a href="#tech">Tech</a>, <a href="#news">Tech news</a>, <a href="#explainers">Explainers</a>.</p>
 
     <h2 id="ai-tools">AI tools</h2>
+{%- assign s = site.articles | where: "section", "AI tools" | sort: "date" | reverse %}
+{%- for a in s %}
 
-{%- assign items = site.articles | where: "section", "AI tools" | sort: "date" | reverse -%}
-{%- for a in items %}
     <div class="card">
       <h3><a href="{{ a.url | remove_first: '/articles/' }}">{{ a.title }}</a></h3>
       <p class="meta"><span>{{ a.date | date: "%-d %B %Y" }}</span><span>About {{ a.read_time }} minutes</span></p>
-      <p>{{ a.summary }}</p>
+      <p>{{ a.card_summary | default: a.summary }}</p>
     </div>
 {%- endfor %}
-
-    <div class="card">
-      <h3><a href="tts-cost-per-finished-minute.html">What a finished minute of text to speech costs: ElevenLabs, Google and Amazon Polly</a></h3>
-      <p class="meta"><span>14 December 2026</span><span>About 7 minutes</span></p>
-      <p>Three published price lists on one unit: about one and a half cents a minute for Google or Amazon neural voices, seventeen for ElevenLabs, and why the plan you can buy sets the bill, not the script.</p>
-    </div>
-
-    <div class="card">
-      <h3><a href="kling-ai-free-pricing-credits.html">Kling AI free, pricing and credits: what a video really costs</a></h3>
-      <p class="meta"><span>13 December 2026</span><span>About 7 minutes</span></p>
-      <p>The free tier's four missing pieces, the credit rate per second at every setting, all five plans at renewal prices, and the retake arithmetic that turns a cheap clip into a Pro month.</p>
-    </div>
-
-    <div class="card">
-      <h3><a href="ai-video-cost-per-second.html">What AI video really costs per second</a></h3>
-      <p class="meta"><span>13 December 2026</span><span>About 7 minutes</span></p>
-      <p>Seven tools in one unit: dollars per second of output, dollars per second you keep after three takes, and the same 60-second project costed on each of them.</p>
-    </div>
-
-    <div class="card">
-      <h3><a href="is-veo-3-free-google-flow.html">Is Veo 3 free? What Google Flow actually gives you</a></h3>
-      <p class="meta"><span>13 December 2026</span><span>About 7 minutes</span></p>
-      <p>The free 50 credits a day, what they buy at each resolution, what the paid plans cost per second, and why the Veo 3.1 previews in the Gemini API are gone.</p>
-    </div>
-
-    <div class="card">
-      <h3><a href="runway-free-plan-credits.html">Runway free plan and credits: what 125 credits actually buy</a></h3>
-      <p class="meta"><span>13 December 2026</span><span>About 6 minutes</span></p>
-      <p>Two Gen-4.5 clips, one Kling clip, and no way to buy more. The credit cost of every model Runway publishes, and what a real thirty-second project needs.</p>
-    </div>
-
-    <div class="card">
-      <h3><a href="elevenlabs-free-tier-alternatives.html">ElevenLabs free tier and the free alternatives worth using</a></h3>
-      <p class="meta"><span>13 December 2026</span><span>About 7 minutes</span></p>
-      <p>Ten minutes of speech a month and no commercial licence. Three API services that do the same job for four to sixty cents per ten-minute video.</p>
-    </div>
 
     <h2 id="tech">Tech</h2>
+{%- assign s = site.articles | where: "section", "Tech" | sort: "date" | reverse %}
+{%- for a in s %}
 
-{%- assign items = site.articles | where: "section", "Tech" | sort: "date" | reverse -%}
-{%- for a in items %}
     <div class="card">
       <h3><a href="{{ a.url | remove_first: '/articles/' }}">{{ a.title }}</a></h3>
       <p class="meta"><span>{{ a.date | date: "%-d %B %Y" }}</span><span>About {{ a.read_time }} minutes</span></p>
-      <p>{{ a.summary }}</p>
+      <p>{{ a.card_summary | default: a.summary }}</p>
     </div>
 {%- endfor %}
-
-    <div class="card">
-      <h3><a href="used-gpu-cost-per-hour-vs-cloud.html">A used RTX 3090 at home against the same card rented by the hour</a></h3>
-      <p class="meta"><span>15 December 2026</span><span>About 6 minutes</span></p>
-      <p>Runpod rents the same card for $0.50 an hour. A used one plus electricity works out cheaper above about an hour and a half of generation a day, and dearer below it. The arithmetic, with every assumption printed.</p>
-    </div>
 
     <h2 id="news">Tech news</h2>
-{%- assign items = site.articles | where: "section", "Tech news" | sort: "date" | reverse -%}
-{%- for a in items %}
+{%- assign s = site.articles | where: "section", "Tech news" %}
+{%- if s.size == 0 %}
+    <p class="empty">No article in this section yet. The first one lands in the next batch.</p>
+{%- else %}{%- for a in s %}
+
     <div class="card">
       <h3><a href="{{ a.url | remove_first: '/articles/' }}">{{ a.title }}</a></h3>
       <p class="meta"><span>{{ a.date | date: "%-d %B %Y" }}</span><span>About {{ a.read_time }} minutes</span></p>
-      <p>{{ a.summary }}</p>
+      <p>{{ a.card_summary | default: a.summary }}</p>
     </div>
-{%- endfor %}
-{%- if items.size == 0 %}
-    <p class="empty">No article in this section yet. The first one lands in the next batch.</p>
-{%- endif %}
+{%- endfor %}{%- endif %}
 
     <h2 id="explainers">Explainers</h2>
+{%- assign s = site.articles | where: "section", "Explainers" | sort: "date" | reverse %}
+{%- for a in s %}
 
-{%- assign items = site.articles | where: "section", "Explainers" | sort: "date" | reverse -%}
-{%- for a in items %}
     <div class="card">
       <h3><a href="{{ a.url | remove_first: '/articles/' }}">{{ a.title }}</a></h3>
       <p class="meta"><span>{{ a.date | date: "%-d %B %Y" }}</span><span>About {{ a.read_time }} minutes</span></p>
-      <p>{{ a.summary }}</p>
+      <p>{{ a.card_summary | default: a.summary }}</p>
     </div>
 {%- endfor %}
-
-    <div class="card">
-      <h3><a href="what-a-token-is.html">What a token is, and how text turns into a bill</a></h3>
-      <p class="meta"><span>17 December 2026</span><span>About 7 minutes</span></p>
-      <p>A token is about four characters, not a word. The three counters every vendor bills on, the same summarising job costed on nine models, and why a chat costs five times the size of the conversation.</p>
-    </div>
 
     <h2>Coming next</h2>
     <p>Queued across the four sections: what a ten-minute video costs line by line once the clips, the voiceover and the music are all paid for; what a used graphics card costs per hour of local generation against the same work rented from an API; a plain-English piece on what a context window actually limits; and a check of what each vendor's commercial licence permits when the video carries ads.</p>

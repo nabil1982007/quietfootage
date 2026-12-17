@@ -35,7 +35,11 @@ content:
         label: One-line summary
         type: text
         required: true
-        description: One sentence. This is the text on the home page and on the articles index.
+        description: One sentence. This is the text under the title on the home page.
+      - name: card_summary
+        label: One-line summary for the articles index (optional)
+        type: text
+        description: Leave empty to reuse the line above.
       - name: source_note
         label: Sources note
         type: string
@@ -52,5 +56,5 @@ content:
         default: 7
       - name: body
         label: Article
-        type: rich-text
-        description: The article itself. Sources at the end.
+        type: text
+        description: The article itself, in Markdown or plain HTML. Sources at the end.

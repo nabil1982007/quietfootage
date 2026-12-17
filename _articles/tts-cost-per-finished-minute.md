@@ -6,7 +6,7 @@ source_note: 'Three vendor pricing pages, read on 14 December 2026'
 summary: 'Three vendors on one unit. Neural narration from Google or Amazon is about $0.016 a minute, the cheapest paid ElevenLabs minute is about $0.17, and the plan ladder decides what you actually pay.'
 card_summary: 'Three published price lists on one unit: about one and a half cents a minute for Google or Amazon neural voices, seventeen for ElevenLabs, and why the plan you can buy sets the bill, not the script.'
 section: 'AI tools'
-date: 2026-12-14
+date: 2026-12-14T00:00
 read_time: 7
 ---
 <figure class="shot">

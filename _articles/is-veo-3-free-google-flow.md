@@ -6,7 +6,7 @@ source_note: 'Google''s own pages, read on 13 December 2026'
 summary: 'Fifty credits a day, what that buys at each resolution, and the state of Veo after the Gemini API previews were shut down.'
 card_summary: 'The free 50 credits a day, what they buy at each resolution, what the paid plans cost per second, and why the Veo 3.1 previews in the Gemini API are gone.'
 section: 'AI tools'
-date: 2026-12-13 19:00:00
+date: 2026-12-13T19:00
 read_time: 7
 ---
 <figure class="shot">

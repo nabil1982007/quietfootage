@@ -6,7 +6,7 @@ source_note: 'ElevenLabs and the alternatives'' own pages, read on 13 December 2
 summary: 'What the free plan''s licence allows, what a minute of speech costs on each plan, and three cheaper APIs with published rates.'
 card_summary: 'Ten minutes of speech a month and no commercial licence. Three API services that do the same job for four to sixty cents per ten-minute video.'
 section: 'AI tools'
-date: 2026-12-13 17:00:00
+date: 2026-12-13T17:00
 read_time: 7
 ---
 <figure class="shot">

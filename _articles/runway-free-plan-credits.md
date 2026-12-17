@@ -6,7 +6,7 @@ source_note: 'Runway''s own pages, read on 13 December 2026'
 summary: 'The one-time 125 credits, the watermark, and the credit cost of every model on Runway''s own comparison table.'
 card_summary: 'Two Gen-4.5 clips, one Kling clip, and no way to buy more. The credit cost of every model Runway publishes, and what a real thirty-second project needs.'
 section: 'AI tools'
-date: 2026-12-13 18:00:00
+date: 2026-12-13T18:00
 read_time: 6
 ---
 <figure class="shot">

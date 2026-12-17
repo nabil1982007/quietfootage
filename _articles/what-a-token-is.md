@@ -6,7 +6,7 @@ source_note: 'Three vendors'' pricing pages and OpenAI''s token documentation, r
 summary: 'One token is about four characters, output costs five times input, and the same summarising job ranges from $0.0002 to $0.019 depending on the model. The counters, in plain English.'
 card_summary: 'A token is about four characters, not a word. The three counters every vendor bills on, the same summarising job costed on nine models, and why a chat costs five times the size of the conversation.'
 section: 'Explainers'
-date: 2026-12-17
+date: 2026-12-17T00:00
 read_time: 7
 ---
 <figure class="shot">

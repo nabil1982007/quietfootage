@@ -6,7 +6,7 @@ source_note: 'Prices read from Kling''s own pages on 13 December 2026'
 summary: 'What the free tier actually gives you, what a credit is worth on each plan, and where the monthly allowance runs out. Prices read from Kling''s own pages on 13 December 2026.'
 card_summary: 'The free tier''s four missing pieces, the credit rate per second at every setting, all five plans at renewal prices, and the retake arithmetic that turns a cheap clip into a Pro month.'
 section: 'AI tools'
-date: 2026-12-13 21:00:00
+date: 2026-12-13T21:00
 read_time: 7
 ---
 <figure class="shot">

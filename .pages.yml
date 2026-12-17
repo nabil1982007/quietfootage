@@ -28,9 +28,13 @@ content:
         options:
           values: [AI tools, Tech, Tech news, Explainers]
       - name: date
-        label: Date
+        label: Date and time
         type: date
         required: true
+        options:
+          time: true
+          format: "yyyy-MM-dd'T'HH:mm"
+        description: New articles sort by this. The time only decides the order of two articles from the same day.
       - name: summary
         label: One-line summary
         type: text

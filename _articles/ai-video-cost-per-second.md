@@ -6,7 +6,7 @@ source_note: 'Every rate read from the vendor''s own page on 13 December 2026'
 summary: 'Seven tools, their published rates, and the same math applied to each: dollars per second of output, then dollars per second you would actually keep.'
 card_summary: 'Seven tools in one unit: dollars per second of output, dollars per second you keep after three takes, and the same 60-second project costed on each of them.'
 section: 'AI tools'
-date: 2026-12-13 20:00:00
+date: 2026-12-13T20:00
 read_time: 7
 ---
 <figure class="shot">

@@ -6,7 +6,7 @@ source_note: 'Rental rates and electricity prices read on 15 December 2026'
 summary: 'Same silicon on both sides, so the hourly rate can be compared directly: $0.50 an hour rented against about $0.16 to $0.70 owned, depending on how many hours a day it actually runs.'
 card_summary: 'Runpod rents the same card for $0.50 an hour. A used one plus electricity works out cheaper above about an hour and a half of generation a day, and dearer below it. The arithmetic, with every assumption printed.'
 section: 'Tech'
-date: 2026-12-15
+date: 2026-12-15T00:00
 read_time: 6
 ---
 <figure class="shot">

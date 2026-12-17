@@ -24,7 +24,7 @@ read_time: 7
 </ul>
 <p>What you do get is a credit grant when you create an account, plus a monthly grant that returning users can claim by logging in. Kling does not print a fixed number for either on its plan page, and its membership FAQ says the amount and validity of free credits can change. Treat the free tier as a demo whose size you discover after signing in.</p>
 <p>If the video is going on a monetised channel, the watermark and the commercial-use restriction end the free tier long before the credits do.</p>
-<p>Whatever the signup grant turns out to be, the useful number is not the credits, it is the clips: divide the grant by the credit cost of the setting you actually want, and that is the size of the demo. Do that before planning anything. The monthly grant returning users can claim is a separate allowance, the FAQ says both can change, and a grant that covers one 1080p clip covers several at 720p.</p>
+<p>Whatever the signup grant turns out to be, the useful number is not the credits, it is the clips: divide the grant by the credit cost of the setting you want, and that is the size of the demo. The monthly grant returning users can claim is a separate allowance, and the FAQ says both can change. Measure it once, then plan on the number you measured, not the one the page implies.</p>
 
 <h2 id="credit-rates">What a credit buys depends on three switches</h2>
 <p>Kling bills video by the second. The credit rate per second changes with resolution, native audio and voice control. From the VIDEO 3.0 model guide:</p>

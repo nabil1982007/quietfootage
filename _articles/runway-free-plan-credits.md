@@ -77,7 +77,7 @@ read_time: 6
   </table>
 </div>
 <p>Aleph 2.0 cannot be run even once on the free plan. That is not a bug; 140 credits is simply more than the free allowance holds. It is also the clearest illustration of how the free tier is shaped: the cheap image models let you play for a while, the expensive video model is out of reach, and the middle of the range is two clips.</p>
-<p>The honest way to read that table is as a test budget, not a trial of the product: two Gen-4.5 clips is enough to see how the model handles one camera move, and not enough to judge a scene. If the watermark is what stops you publishing the result, the free plan has already told you what it is for. It demonstrates how the model behaves; the paid month is where the licence question goes away.</p>
+<p>The honest way to read that table is as a test budget, not a trial of the product: two Gen-4.5 clips is enough to see how the model handles one camera move, and not enough to judge a scene. If the watermark is what stops you publishing the result, the free plan has already told you what it is for: it demonstrates how the model behaves, and the paid month is where the watermark goes away.</p>
 
 <h2>What a real project costs</h2>
 <p>Take a thirty-second video made of five-second clips, which is the natural unit on Runway. That is six clips before retakes, and at three attempts per keeper it is eighteen generations. On Gen-4.5 that is 1,080 credits.</p>

@@ -1,0 +1,56 @@
+# Pages CMS configuration for quietfootage.com
+# The form below writes one Markdown file per article into _articles/.
+# GitHub Pages builds it with Jekyll into /articles/<file-name>.html
+
+media:
+  input: assets/shots
+  output: /assets/shots
+
+content:
+  - name: articles
+    label: Articles
+    type: collection
+    path: _articles
+    filename: '{primary}.md'
+    view:
+      fields: [date, title, section]
+      default: { sort: date, order: desc }
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+        description: The headline. It also becomes the web address, so keep it specific.
+      - name: section
+        label: Section
+        type: select
+        required: true
+        options:
+          values: [AI tools, Tech, Tech news, Explainers]
+      - name: date
+        label: Date
+        type: date
+        required: true
+      - name: summary
+        label: One-line summary
+        type: text
+        required: true
+        description: One sentence. This is the text on the home page and on the articles index.
+      - name: source_note
+        label: Sources note
+        type: string
+        required: true
+        description: 'Where the numbers came from and when you read them, for example: Vendor pricing pages, read on 17 December 2026'
+      - name: lede
+        label: Opening paragraph
+        type: text
+        required: true
+        description: The larger paragraph under the title.
+      - name: read_time
+        label: Reading time in minutes
+        type: number
+        default: 7
+      - name: body
+        label: Article
+        type: rich-text
+        description: The article itself. Sources at the end.

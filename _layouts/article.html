@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} - Quiet Footage</title>
+<meta name="description" content="{{ page.description | default: page.summary }}">
+<link rel="canonical" href="https://quietfootage.com{{ page.url }}">
+<link rel="stylesheet" href="../assets/style.css?v=20261213f">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141d2e" media="(prefers-color-scheme: dark)">
+<meta property="og:site_name" content="Quiet Footage">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{{ page.title }} - Quiet Footage">
+<meta property="og:description" content="{{ page.description | default: page.summary }}">
+<meta property="og:url" content="https://quietfootage.com{{ page.url }}">
+<meta property="og:image" content="https://quietfootage.com/assets/og-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Quiet Footage">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ page.title }} - Quiet Footage">
+<meta name="twitter:description" content="{{ page.description | default: page.summary }}">
+<meta name="twitter:image" content="https://quietfootage.com/assets/og-1200x630.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><svg class="brand-mark" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path class="mk-frame" d="M14.6 3H7.6A4.6 4.6 0 0 0 3 7.6v8.8A4.6 4.6 0 0 0 7.6 21h8.8a4.6 4.6 0 0 0 4.6-4.6V9.4" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/><circle class="mk-dot" cx="18.4" cy="5.6" r="3.2" fill="#0a7d4f"/></svg>Quiet <span>Footage</span></a>
+    <nav class="main" aria-label="Main">
+      <a href="../start-here.html">Start here</a>
+      <a href="index.html" aria-current="page">Articles</a>
+      <a href="../tools.html">Tools</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+    <a class="fb-nav" href="https://www.facebook.com/quiet.footage/" target="_blank" rel="noopener" aria-label="Quiet Footage on Facebook"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M15.12 5.32H17V2.14A26.11 26.11 0 0 0 14.26 2C11.45 2 9.53 3.72 9.53 6.88V9.4H6.6v3.56h2.93V22h3.6v-9.04h2.93l.44-3.56h-3.37V7.22c0-1.03.28-1.9 1.99-1.9z"/></svg></a>
+    <a class="support-btn support-btn-nav" href="https://paypal.me/mouhssinagri" target="_blank" rel="noopener">Support</a>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+    <h1>{{ page.title }}</h1>
+    <p class="meta"><span>By Alex</span><span>Last updated {{ page.date | date: "%-d %B %Y" }}</span><span>{{ page.source_note }}</span></p>
+
+    <p class="lede">{{ page.lede }}</p>
+
+{{ content }}
+</main>
+<footer class="site">
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <a href="../start-here.html">Start here</a>
+      <a href="index.html">Articles</a>
+      <a href="../tools.html">Tools</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+      <a href="../privacy.html">Privacy</a>
+      <a href="../affiliate-disclosure.html">Affiliate disclosure</a>
+      <a class="fb" href="https://www.facebook.com/quiet.footage/" target="_blank" rel="noopener" aria-label="Quiet Footage on Facebook"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M15.12 5.32H17V2.14A26.11 26.11 0 0 0 14.26 2C11.45 2 9.53 3.72 9.53 6.88V9.4H6.6v3.56h2.93V22h3.6v-9.04h2.93l.44-3.56h-3.37V7.22c0-1.03.28-1.9 1.99-1.9z"/></svg></a>
+    </nav>
+    <p class="support"><a class="support-btn" href="https://paypal.me/mouhssinagri" target="_blank" rel="noopener">Support this site</a></p>
+    <p>Quiet Footage. Written by Alex. AI tools, tech news and explainers, with the date on every source.</p>
+  </div>
+</footer>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "daa071bddea34c4da4d8467fe2f76224"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -1,0 +1,23 @@
+# Jekyll configuration for quietfootage.com
+title: Quiet Footage
+description: AI tools, tech news and plain-text explainers, with the date on every source.
+url: https://quietfootage.com
+timezone: Etc/UTC
+markdown: kramdown
+plugins: []
+
+collections:
+  articles:
+    output: true
+    permalink: /articles/:name.html
+
+defaults:
+  - scope:
+      path: ""
+      type: articles
+    values:
+      layout: article
+
+exclude:
+  - README.md
+  - check-placeholders.sh

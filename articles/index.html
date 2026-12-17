@@ -1,3 +1,5 @@
+---
+---
 <!doctype html>
 <html lang="en">
 <head>
@@ -51,6 +53,15 @@
 
     <h2 id="ai-tools">AI tools</h2>
 
+{%- assign items = site.articles | where: "section", "AI tools" | sort: "date" | reverse -%}
+{%- for a in items %}
+    <div class="card">
+      <h3><a href="{{ a.url | remove_first: '/articles/' }}">{{ a.title }}</a></h3>
+      <p class="meta"><span>{{ a.date | date: "%-d %B %Y" }}</span><span>About {{ a.read_time }} minutes</span></p>
+      <p>{{ a.summary }}</p>
+    </div>
+{%- endfor %}
+
     <div class="card">
       <h3><a href="tts-cost-per-finished-minute.html">What a finished minute of text to speech costs: ElevenLabs, Google and Amazon Polly</a></h3>
       <p class="meta"><span>14 December 2026</span><span>About 7 minutes</span></p>
@@ -89,6 +100,15 @@
 
     <h2 id="tech">Tech</h2>
 
+{%- assign items = site.articles | where: "section", "Tech" | sort: "date" | reverse -%}
+{%- for a in items %}
+    <div class="card">
+      <h3><a href="{{ a.url | remove_first: '/articles/' }}">{{ a.title }}</a></h3>
+      <p class="meta"><span>{{ a.date | date: "%-d %B %Y" }}</span><span>About {{ a.read_time }} minutes</span></p>
+      <p>{{ a.summary }}</p>
+    </div>
+{%- endfor %}
+
     <div class="card">
       <h3><a href="used-gpu-cost-per-hour-vs-cloud.html">A used RTX 3090 at home against the same card rented by the hour</a></h3>
       <p class="meta"><span>15 December 2026</span><span>About 6 minutes</span></p>
@@ -96,9 +116,28 @@
     </div>
 
     <h2 id="news">Tech news</h2>
+{%- assign items = site.articles | where: "section", "Tech news" | sort: "date" | reverse -%}
+{%- for a in items %}
+    <div class="card">
+      <h3><a href="{{ a.url | remove_first: '/articles/' }}">{{ a.title }}</a></h3>
+      <p class="meta"><span>{{ a.date | date: "%-d %B %Y" }}</span><span>About {{ a.read_time }} minutes</span></p>
+      <p>{{ a.summary }}</p>
+    </div>
+{%- endfor %}
+{%- if items.size == 0 %}
     <p class="empty">No article in this section yet. The first one lands in the next batch.</p>
+{%- endif %}
 
     <h2 id="explainers">Explainers</h2>
+
+{%- assign items = site.articles | where: "section", "Explainers" | sort: "date" | reverse -%}
+{%- for a in items %}
+    <div class="card">
+      <h3><a href="{{ a.url | remove_first: '/articles/' }}">{{ a.title }}</a></h3>
+      <p class="meta"><span>{{ a.date | date: "%-d %B %Y" }}</span><span>About {{ a.read_time }} minutes</span></p>
+      <p>{{ a.summary }}</p>
+    </div>
+{%- endfor %}
 
     <div class="card">
       <h3><a href="what-a-token-is.html">What a token is, and how text turns into a bill</a></h3>

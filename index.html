@@ -1,3 +1,5 @@
+---
+---
 <!doctype html>
 <html lang="en">
 <head>
@@ -72,6 +74,13 @@
     </div>
 
     <h2>Latest</h2>
+{%- assign latest = site.articles | sort: "date" | reverse -%}
+{%- for a in latest limit:5 %}
+    <div class="card">
+      <h3><a href="{{ a.url | remove_first: '/' }}">{{ a.title }}</a></h3>
+      <p>{{ a.summary }}</p>
+    </div>
+{%- endfor %}
     <div class="card">
       <h3><a href="articles/what-a-token-is.html">What a token is, and how text turns into a bill</a></h3>
       <p>One token is about four characters, output costs five times input, and the same summarising job ranges from $0.0002 to $0.019 depending on the model. The counters, in plain English.</p>

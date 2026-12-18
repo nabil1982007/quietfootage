@@ -6,7 +6,7 @@ source_note: 'Gemini API, Google Cloud text-to-speech and Kling membership pages
 summary: 'Google''s Gemini 3.8 Flash doubles on 1 January, in a cell that prints both prices. Four shapes a quiet rise takes, and what the doubling costs on a real job.'
 card_summary: 'Gemini 3.8 Flash doubles on 1 January 2027, printed in the same cell as today''s price. The four shapes a quiet price rise takes, the arithmetic on one real workload, and the phrases worth searching for on any pricing page.'
 section: 'Tech news'
-date: 2026-12-18T12:30
+date: 2026-12-18T11:00
 read_time: 8
 ---
 <figure class="shot">

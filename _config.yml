@@ -3,6 +3,7 @@ title: Quiet Footage
 description: AI tools, tech news and plain-text explainers, with the date on every source.
 url: https://quietfootage.com
 timezone: Etc/UTC
+future: true
 markdown: kramdown
 plugins: []
 

@@ -119,7 +119,7 @@ footer.site nav a.fb:hover,footer.site nav a.fb:focus{color:var(--fg)}
   h1{font-size:2.1rem}
   h2{font-size:1.44rem}
   header.site{--headgap:.9rem;border-radius:1.1rem;width:min(44rem,calc(100% - 2.4rem))}
-  header.site .wrap{padding:.6rem 1.2rem}
+  header.site .wrap{gap:.3rem .55rem;padding:.6rem 1.1rem}
   nav.main{gap:.15rem .3rem}
   nav.main a{padding:.3rem .55rem}
   a.support-btn.support-btn-nav{font-size:.85rem;padding:.34rem .85rem}

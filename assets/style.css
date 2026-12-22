@@ -110,7 +110,7 @@ footer.site nav a.fb:hover,footer.site nav a.fb:focus{color:var(--fg)}
 .skip:focus{left:1rem;top:1rem;background:var(--surface);color:var(--fg);padding:.55rem .85rem;border-radius:.6rem;box-shadow:var(--shadow);z-index:30}
 @media (max-width:43.99rem){
   header.site .wrap{align-items:center;padding:.45rem .8rem}
-  nav.main{order:3;flex-basis:100%}
+  nav.main{order:3;flex-basis:100%;display:grid;grid-template-columns:repeat(3,max-content);justify-content:start;gap:.2rem .5rem}
   a.support-btn.support-btn-nav{order:2;flex-basis:auto}
   h1,h2,h3,h4,[id]{scroll-margin-top:7.4rem}
 }

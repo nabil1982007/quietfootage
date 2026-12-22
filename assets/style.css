@@ -120,8 +120,8 @@ footer.site nav a.fb:hover,footer.site nav a.fb:focus{color:var(--fg)}
   h2{font-size:1.44rem}
   header.site{--headgap:.9rem;border-radius:1.1rem;width:min(44rem,calc(100% - 2.4rem))}
   header.site .wrap{padding:.6rem 1.2rem}
-  nav.main{gap:.15rem .4rem}
-  nav.main a{padding:.3rem .7rem}
+  nav.main{gap:.15rem .3rem}
+  nav.main a{padding:.3rem .55rem}
   a.support-btn.support-btn-nav{font-size:.85rem;padding:.34rem .85rem}
   main{padding:1.4rem 0 1.8rem}
   main > .wrap{padding:2.2rem 2.4rem}

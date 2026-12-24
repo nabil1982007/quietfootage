@@ -10,8 +10,8 @@ date: 2026-12-24T11:45
 read_time: 7
 ---
 <figure class="shot">
-  <img src="../assets/shots/replicate-flux-image-prices.webp" alt="Replicate's pricing page showing three FLUX models with their per-image prices: flux-1.1-pro at $0.04 per output image, flux-dev at $0.025 per output image, and flux-schnell at $3.00 per thousand output images" width="1100" height="301" loading="lazy" decoding="async">
-  <figcaption>Replicate's pricing page at replicate.com/pricing, captured 24 December 2026. The same family of models, three prices, a factor of thirteen apart. Screenshot from Replicate's site, not from an account.</figcaption>
+  <img src="../assets/shots/replicate-flux-1-1-pro-price.webp" alt="Replicate's pricing card for black-forest-labs/flux-1.1-pro showing $0.04 per output image" width="800" height="735" loading="lazy" decoding="async">
+  <figcaption>Replicate's pricing page at replicate.com/pricing, captured 24 December 2026: $0.04 per output image for FLUX 1.1 Pro, $0.025 for FLUX dev, and $3.00 per thousand images for FLUX schnell. The same family of models, a factor of thirteen apart. Screenshot from Replicate's site, not from an account.</figcaption>
 </figure>
 
 <h2 id="raw">What a raw image costs</h2>

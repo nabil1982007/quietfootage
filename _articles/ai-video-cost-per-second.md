@@ -8,6 +8,10 @@ card_summary: 'Seven tools in one unit: dollars per second of output, dollars pe
 section: 'AI tools'
 date: 2026-12-13T20:00
 read_time: 7
+image: 'assets/shots/kling-api-per-second-pricing.webp'
+image_alt: 'Kling''s API price list for Kling 4.0 video, billed per second of output: 1.0 units per second at 720p, 1.5 at 1080p and 3.5 at 4K with no input video'
+image_w: 1740
+image_h: 790
 ---
 <figure class="shot">
   <img src="../assets/shots/kling-api-per-second-pricing.webp" alt="Kling's API price list for Kling 4.0 video, billed per second of output: 1.0 units per second at 720p, 1.5 at 1080p and 3.5 at 4K with no input video" width="1740" height="790" loading="lazy" decoding="async">

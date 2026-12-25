@@ -8,6 +8,10 @@ card_summary: 'The list price is per image made, not per image kept. With the ve
 section: 'AI tools'
 date: 2026-12-24T11:45
 read_time: 7
+image: 'assets/shots/replicate-flux-1-1-pro-price.webp'
+image_alt: 'Replicate''s pricing card for black-forest-labs/flux-1.1-pro showing $0.04 per output image'
+image_w: 800
+image_h: 735
 ---
 <figure class="shot">
   <img src="../assets/shots/replicate-flux-1-1-pro-price.webp" alt="Replicate's pricing card for black-forest-labs/flux-1.1-pro showing $0.04 per output image" width="800" height="735" loading="lazy" decoding="async">

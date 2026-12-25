@@ -8,6 +8,10 @@ card_summary: 'Two Gen-4.5 clips, one Kling clip, and no way to buy more. The cr
 section: 'AI tools'
 date: 2026-12-13T18:00
 read_time: 6
+image: 'assets/shots/runway-pricing-plans.webp'
+image_alt: 'Runway''s pricing page showing the Free plan at $0 a month with 125 credits and the Standard plan at $12 a month with 625 credits a month'
+image_w: 1240
+image_h: 590
 ---
 <figure class="shot">
   <img src="../assets/shots/runway-pricing-plans.webp" alt="Runway's pricing page showing the Free plan at $0 a month with 125 credits and the Standard plan at $12 a month with 625 credits a month" width="1240" height="590" loading="lazy" decoding="async">

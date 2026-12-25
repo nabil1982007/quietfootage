@@ -8,6 +8,10 @@ card_summary: 'Gemini 3.8 Flash doubles on 1 January 2027, from an introductory 
 section: 'Tech news'
 date: 2026-12-18T11:00
 read_time: 8
+image: 'assets/shots/gemini-3-8-flash-price-change.webp'
+image_alt: 'Gemini 3.8 Flash pricing table showing input tokens at $0.75 through December 31, 2026 and $1.50 starting January 1, 2027, with output at $3.75 and $7.50'
+image_w: 1200
+image_h: 1416
 ---
 <figure class="shot">
   <img src="../assets/shots/gemini-3-8-flash-price-change.webp" alt="Gemini 3.8 Flash pricing table showing input tokens at $0.75 through December 31, 2026 and $1.50 starting January 1, 2027, with output at $3.75 and $7.50" width="1200" height="1416" loading="lazy" decoding="async">

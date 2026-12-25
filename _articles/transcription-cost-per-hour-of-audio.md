@@ -8,6 +8,10 @@ card_summary: 'Four rate cards, three different units, one hour of audio. Where 
 section: 'AI tools'
 date: 2026-12-25T11:45
 read_time: 7
+image: 'assets/shots/deepgram-stt-rates.webp'
+image_alt: 'Deepgram pricing table listing Flux STT English at $0.0065 per minute, Flux STT Multilingual at $0.0078, Nova-3 Monolingual at $0.0048 and Nova-3 Multilingual at $0.0058'
+image_w: 1000
+image_h: 657
 ---
 <figure class="shot">
   <img src="../assets/shots/deepgram-stt-rates.webp" alt="Deepgram pricing table listing Flux STT English at $0.0065 per minute, Flux STT Multilingual at $0.0078, Nova-3 Monolingual at $0.0048 and Nova-3 Multilingual at $0.0058" width="1000" height="657" loading="lazy" decoding="async">

@@ -8,6 +8,10 @@ card_summary: 'The free 50 credits a day, what they buy at each resolution, what
 section: 'AI tools'
 date: 2026-12-13T19:00
 read_time: 7
+image: 'assets/shots/flow-credit-costs.webp'
+image_alt: 'Google''s Flow help page table of credit costs: 1 credit per second at 360p and 3 credits per second at 720p for all users, with clips longer than 10 seconds limited to Google AI Plus, Pro and Ultra subscribers'
+image_w: 1436
+image_h: 1314
 ---
 <figure class="shot">
   <img src="../assets/shots/flow-credit-costs.webp" alt="Google's Flow help page table of credit costs: 1 credit per second at 360p and 3 credits per second at 720p for all users, with clips longer than 10 seconds limited to Google AI Plus, Pro and Ultra subscribers" width="1436" height="1314" loading="lazy" decoding="async">

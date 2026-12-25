@@ -8,6 +8,10 @@ card_summary: 'A monthly allowance, a one-time grant, a daily cap and a model he
 section: 'Tech news'
 date: 2026-12-23T11:45
 read_time: 7
+image: 'assets/shots/suno-free-plan-card.webp'
+image_alt: 'Suno''s Free plan card showing $0 a month, free forever, 50 song credits per day, standard features only, no monthly song downloads, no commercial rights, no add-on song credit purchases and no stem separation'
+image_w: 520
+image_h: 1131
 ---
 <figure class="shot">
   <img src="../assets/shots/suno-free-plan-card.webp" alt="Suno's Free plan card showing $0 a month, free forever, 50 song credits per day, standard features only, no monthly song downloads, no commercial rights, no add-on song credit purchases and no stem separation" width="520" height="1131" loading="lazy" decoding="async">

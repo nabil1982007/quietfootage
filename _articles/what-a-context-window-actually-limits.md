@@ -8,6 +8,10 @@ card_summary: 'What the 1M on the model page really limits: the instructions, th
 section: 'Explainers'
 date: 2026-12-22T11:45
 read_time: 8
+image: 'assets/shots/gemini-4-shared-context-window.webp'
+image_alt: 'Google''s Gemini API long context page, the paragraph explaining that in Gemini 4 the 1M-token context window is shared across input, thinking and output tokens, and that earlier Gemini 3 and 2.5 models use separate 1M input and 64K output budgets'
+image_w: 1000
+image_h: 199
 ---
 <figure class="shot">
   <img src="../assets/shots/gemini-4-shared-context-window.webp" alt="Google's Gemini API long context page, the paragraph explaining that in Gemini 4 the 1M-token context window is shared across input, thinking and output tokens, and that earlier Gemini 3 and 2.5 models use separate 1M input and 64K output budgets" width="1000" height="199" loading="lazy" decoding="async">

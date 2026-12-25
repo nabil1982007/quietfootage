@@ -8,6 +8,10 @@ card_summary: 'Ten minutes of speech a month and no commercial licence. Three AP
 section: 'AI tools'
 date: 2026-12-13T17:00
 read_time: 7
+image: 'assets/shots/elevenlabs-pricing-plans.webp'
+image_alt: 'ElevenLabs'' pricing page comparing the Free plan at $0 a month with 10,000 credits a month and the Starter plan at $6 a month with 30,000 credits a month'
+image_w: 1152
+image_h: 1560
 ---
 <figure class="shot">
   <img src="../assets/shots/elevenlabs-pricing-plans.webp" alt="ElevenLabs' pricing page comparing the Free plan at $0 a month with 10,000 credits a month and the Starter plan at $6 a month with 30,000 credits a month" width="1152" height="1560" loading="lazy" decoding="async">

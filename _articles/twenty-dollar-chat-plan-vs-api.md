@@ -8,6 +8,10 @@ card_summary: 'Three $20 chat plans priced against their own APIs: the break-eve
 section: 'AI tools'
 date: 2026-12-19T21:20
 read_time: 8
+image: 'assets/shots/claude-pro-plan-card.webp'
+image_alt: 'Claude Pro plan card showing $17 per month with the annual subscription and $20 if billed monthly'
+image_w: 1100
+image_h: 1045
 ---
 <figure class="shot">
   <img src="../assets/shots/claude-pro-plan-card.webp" alt="Claude Pro plan card showing $17 per month with the annual subscription and $20 if billed monthly" width="1100" height="1045" loading="lazy" decoding="async">

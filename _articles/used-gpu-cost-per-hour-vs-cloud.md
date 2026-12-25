@@ -8,6 +8,10 @@ card_summary: 'Runpod rents the same card for $0.50 an hour. A used one plus ele
 section: 'Tech'
 date: 2026-12-15T00:00
 read_time: 6
+image: 'assets/shots/runpod-rtx3090-price.webp'
+image_alt: 'Runpod''s GPU price list showing an RTX 3090 with 24 GB of VRAM, 125 GB of RAM and 16 vCPUs at $0.50 per hour, an RTX 4090 at $0.89 and an RTX A5000 at $0.27'
+image_w: 1232
+image_h: 432
 ---
 <figure class="shot">
   <img src="../assets/shots/runpod-rtx3090-price.webp" alt="Runpod's GPU price list showing an RTX 3090 with 24 GB of VRAM, 125 GB of RAM and 16 vCPUs at $0.50 per hour, an RTX 4090 at $0.89 and an RTX A5000 at $0.27" width="1232" height="432" loading="lazy" decoding="async">

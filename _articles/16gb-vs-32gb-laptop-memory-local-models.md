@@ -8,6 +8,10 @@ card_summary: 'Sixteen gigabytes fits a 14B model at 4-bit and little else. Thir
 section: 'Tech'
 date: 2026-12-21T11:45
 read_time: 8
+image: 'assets/shots/ollama-qwen3-tags.webp'
+image_alt: 'Ollama''s qwen3 tag list showing download sizes from 523MB for the 0.6b model to 142GB for the 235b model, with 9.3GB for 14b, 19GB for 30b and 20GB for 32b'
+image_w: 1000
+image_h: 971
 ---
 <figure class="shot">
   <img src="../assets/shots/ollama-qwen3-tags.webp" alt="Ollama's qwen3 tag list showing download sizes from 523MB for the 0.6b model to 142GB for the 235b model, with 9.3GB for 14b, 19GB for 30b and 20GB for 32b" width="1000" height="971" loading="lazy" decoding="async">

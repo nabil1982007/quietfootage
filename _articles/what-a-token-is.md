@@ -8,6 +8,10 @@ card_summary: 'A token is about four characters, not a word. The three counters 
 section: 'Explainers'
 date: 2026-12-17T00:00
 read_time: 7
+image: 'assets/shots/openai-token-prices.webp'
+image_alt: 'OpenAI''s price table per one million tokens, showing GPT-6.3 Astra at $8 input and $40 output, GPT-6.2 Sol at $2 and $10, GPT-6.1 Terra at $1 and $5, and GPT-6 Luna at $0.10 and $0.50, with cached input at a fraction of the input price'
+image_w: 1232
+image_h: 530
 ---
 <figure class="shot">
   <img src="../assets/shots/openai-token-prices.webp" alt="OpenAI's price table per one million tokens, showing GPT-6.3 Astra at $8 input and $40 output, GPT-6.2 Sol at $2 and $10, GPT-6.1 Terra at $1 and $5, and GPT-6 Luna at $0.10 and $0.50, with cached input at a fraction of the input price" width="1232" height="530" loading="lazy" decoding="async">

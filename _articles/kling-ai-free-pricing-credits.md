@@ -8,6 +8,10 @@ card_summary: 'The free tier''s four missing pieces, the credit rate per second 
 section: 'AI tools'
 date: 2026-12-13T21:00
 read_time: 7
+image: 'assets/shots/kling-credits-plans.webp'
+image_alt: 'Kling''s credit cost guide showing the Basic plan with no monthly credits and the Standard plan at $6.99 a month for 660 credits'
+image_w: 1300
+image_h: 1072
 ---
 <figure class="shot">
   <img src="../assets/shots/kling-credits-plans.webp" alt="Kling's credit cost guide showing the Basic plan with no monthly credits and the Standard plan at $6.99 a month for 660 credits" width="1300" height="1072" loading="lazy" decoding="async">

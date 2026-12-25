@@ -78,10 +78,14 @@
     <h2>Latest</h2>
 {%- assign latest = site.articles | sort: "date" | reverse %}
 {%- for a in latest %}
-    <div class="card">
-      <h3><a href="{{ a.url | remove_first: '/' }}">{{ a.title }}</a></h3>
-      <p>{{ a.summary }}</p>
-    </div>
+    <article class="card post">
+      <a class="thumb" href="{{ a.url | remove_first: '/' }}" tabindex="-1" aria-hidden="true"><img src="{{ a.image }}" alt="" width="{{ a.image_w }}" height="{{ a.image_h }}" loading="lazy" decoding="async"></a>
+      <div class="post-body">
+        <p class="kicker"><span class="sec">{{ a.section }}</span><time datetime="{{ a.date | date: '%Y-%m-%d' }}">{{ a.date | date: "%-d %B %Y" }}</time><span>{{ a.read_time }} min read</span></p>
+        <h3><a href="{{ a.url | remove_first: '/' }}">{{ a.title }}</a></h3>
+        <p>{{ a.summary }}</p>
+      </div>
+    </article>
 {%- endfor %}
 
     <h2>How this site works</h2>

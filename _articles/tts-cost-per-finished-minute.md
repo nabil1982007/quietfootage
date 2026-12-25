@@ -8,6 +8,10 @@ card_summary: 'Three published price lists on one unit: about one and a half cen
 section: 'AI tools'
 date: 2026-12-14T00:00
 read_time: 7
+image: 'assets/shots/google-tts-prices.webp'
+image_alt: 'Google Cloud''s text to speech price table showing WaveNet and Standard voices at 4 dollars per million characters, Neural2 and Polyglot at 16 dollars, and Studio voices at 160 dollars per million characters'
+image_w: 1232
+image_h: 746
 ---
 <figure class="shot">
   <img src="../assets/shots/google-tts-prices.webp" alt="Google Cloud's text to speech price table showing WaveNet and Standard voices at 4 dollars per million characters, Neural2 and Polyglot at 16 dollars, and Studio voices at 160 dollars per million characters" width="1232" height="746" loading="lazy" decoding="async">

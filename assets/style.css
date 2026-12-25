@@ -178,3 +178,10 @@ p.empty{font-size:.92rem;color:var(--muted);margin:0 0 1.7rem}
   nav.main{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:.15rem .3rem}
   nav.main a{padding:.2rem .36rem}
 }
+
+/* phone: give wide price tables as much room as the column allows */
+@media (max-width:30rem){
+  table{font-size:.82rem}
+  th,td{padding:.42rem .45rem}
+  caption{padding:.5rem .55rem}
+}

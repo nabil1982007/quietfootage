@@ -9,6 +9,7 @@
   <url><loc>https://quietfootage.com/about.html</loc><lastmod>2026-12-13</lastmod><priority>0.4</priority></url>
   <url><loc>https://quietfootage.com/contact.html</loc><lastmod>2026-12-13</lastmod><priority>0.4</priority></url>
   <url><loc>https://quietfootage.com/privacy.html</loc><lastmod>2026-12-22</lastmod><priority>0.3</priority></url>
+  <url><loc>https://quietfootage.com/terms.html</loc><lastmod>2026-12-25</lastmod><priority>0.3</priority></url>
   <url><loc>https://quietfootage.com/affiliate-disclosure.html</loc><lastmod>2026-12-13</lastmod><priority>0.3</priority></url>
 {%- assign sorted = site.articles | sort: "date" %}
 {%- for a in sorted %}

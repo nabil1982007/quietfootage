@@ -38,15 +38,15 @@ image_h: 1314
 <p>One inconsistency worth knowing: the Google AI plans comparison table lists the free row as "100/mo + 50/day" Flow credits, while the Flow help page describes 50 a day for people without a subscription. I would plan on 50 a day and treat any extra as a bonus.</p>
 
 <div class="table-wrap">
-  <table>
-    <caption>Flow credits by plan, from Google's AI plans page and Flow help, read 13 December 2026. On a phone, scroll the table sideways.</caption>
+  <table class="stack">
+    <caption>Flow credits by plan, from Google's AI plans page and Flow help, read 13 December 2026. On a phone each row reads as a label and its value.</caption>
     <thead><tr><th>Plan</th><th class="num">Price</th><th class="num">Flow credits</th><th class="num">$ per credit</th></tr></thead>
     <tbody>
-      <tr><td>No subscription</td><td class="num">$0</td><td class="num">50 per day</td><td class="num">—</td></tr>
-      <tr><td>Google AI Plus</td><td class="num">$4.99/mo</td><td class="num">200 per month</td><td class="num">$0.025</td></tr>
-      <tr><td>Google AI Pro</td><td class="num">$19.99/mo</td><td class="num">1,000 per month</td><td class="num">$0.020</td></tr>
-      <tr><td>Google AI Ultra</td><td class="num">$99.99/mo</td><td class="num">10,000 per month</td><td class="num">$0.010</td></tr>
-      <tr><td>Google AI Ultra 20x</td><td class="num">$199.99/mo</td><td class="num">25,000 per month</td><td class="num">$0.008</td></tr>
+      <tr><td data-label="Plan">No subscription</td><td class="num" data-label="Price">$0</td><td class="num" data-label="Flow credits">50 per day</td><td class="num" data-label="$ per credit">—</td></tr>
+      <tr><td data-label="Plan">Google AI Plus</td><td class="num" data-label="Price">$4.99/mo</td><td class="num" data-label="Flow credits">200 per month</td><td class="num" data-label="$ per credit">$0.025</td></tr>
+      <tr><td data-label="Plan">Google AI Pro</td><td class="num" data-label="Price">$19.99/mo</td><td class="num" data-label="Flow credits">1,000 per month</td><td class="num" data-label="$ per credit">$0.020</td></tr>
+      <tr><td data-label="Plan">Google AI Ultra</td><td class="num" data-label="Price">$99.99/mo</td><td class="num" data-label="Flow credits">10,000 per month</td><td class="num" data-label="$ per credit">$0.010</td></tr>
+      <tr><td data-label="Plan">Google AI Ultra 20x</td><td class="num" data-label="Price">$199.99/mo</td><td class="num" data-label="Flow credits">25,000 per month</td><td class="num" data-label="$ per credit">$0.008</td></tr>
     </tbody>
   </table>
 </div>
@@ -55,18 +55,18 @@ image_h: 1314
 <h2>What a clip costs inside Flow</h2>
 <p>Google publishes credit costs per generation in the Flow help centre. Two models matter for video.</p>
 <div class="table-wrap">
-  <table>
+  <table class="stack">
     <caption>Flow credit cost per second of video, as published by Google</caption>
     <thead><tr><th>Model and setting</th><th>Who can use it</th><th class="num">Credits</th></tr></thead>
     <tbody>
-      <tr><td>Gemini Omni Flash 1.2, 360p, up to 10s</td><td>Everyone</td><td class="num">1 per second</td></tr>
-      <tr><td>Gemini Omni Flash 1.2, 720p, up to 10s</td><td>Everyone</td><td class="num">3 per second</td></tr>
-      <tr><td>Gemini Omni Flash 1.2, 720p, 11 to 15s</td><td>Subscribers</td><td class="num">6 per extra second</td></tr>
-      <tr><td>Veo 3.1 Lite, 720p, 4s, 6s or 8s clip</td><td>Everyone</td><td class="num">10 per clip</td></tr>
-      <tr><td>Veo 3.1 Lite, 720p, same lengths</td><td>Ultra subscribers</td><td class="num">5 per clip</td></tr>
-      <tr><td>Veo 3.1 Lite, lower priority mode</td><td>Ultra 20x and family managers</td><td class="num">0</td></tr>
-      <tr><td>Upscale to 1080p, 1 to 10s</td><td>Subscribers</td><td class="num">0, then 1 per extra second</td></tr>
-      <tr><td>Upscale to 4K, 1 to 10s</td><td>Ultra</td><td class="num">50 flat</td></tr>
+      <tr><td data-label="Model and setting">Gemini Omni Flash 1.2, 360p, up to 10s</td><td data-label="Who can use it">Everyone</td><td class="num" data-label="Credits">1 per second</td></tr>
+      <tr><td data-label="Model and setting">Gemini Omni Flash 1.2, 720p, up to 10s</td><td data-label="Who can use it">Everyone</td><td class="num" data-label="Credits">3 per second</td></tr>
+      <tr><td data-label="Model and setting">Gemini Omni Flash 1.2, 720p, 11 to 15s</td><td data-label="Who can use it">Subscribers</td><td class="num" data-label="Credits">6 per extra second</td></tr>
+      <tr><td data-label="Model and setting">Veo 3.1 Lite, 720p, 4s, 6s or 8s clip</td><td data-label="Who can use it">Everyone</td><td class="num" data-label="Credits">10 per clip</td></tr>
+      <tr><td data-label="Model and setting">Veo 3.1 Lite, 720p, same lengths</td><td data-label="Who can use it">Ultra subscribers</td><td class="num" data-label="Credits">5 per clip</td></tr>
+      <tr><td data-label="Model and setting">Veo 3.1 Lite, lower priority mode</td><td data-label="Who can use it">Ultra 20x and family managers</td><td class="num" data-label="Credits">0</td></tr>
+      <tr><td data-label="Model and setting">Upscale to 1080p, 1 to 10s</td><td data-label="Who can use it">Subscribers</td><td class="num" data-label="Credits">0, then 1 per extra second</td></tr>
+      <tr><td data-label="Model and setting">Upscale to 4K, 1 to 10s</td><td data-label="Who can use it">Ultra</td><td class="num" data-label="Credits">50 flat</td></tr>
     </tbody>
   </table>
 </div>
@@ -85,14 +85,14 @@ image_h: 1314
 <h2>What the paid plans cost per second</h2>
 <p>Convert the credit prices at the plan rates and the picture changes with the tier, not with the model:</p>
 <div class="table-wrap">
-  <table>
+  <table class="stack">
     <caption>Cost of one second of Flow video at each plan's credit price</caption>
     <thead><tr><th>Plan</th><th class="num">720p Omni Flash<br>3 credits/s</th><th class="num">360p Omni Flash<br>1 credit/s</th><th class="num">Veo 3.1 Lite clip<br>10 credits per 8s</th></tr></thead>
     <tbody>
-      <tr><td>Plus, $4.99</td><td class="num">$0.075</td><td class="num">$0.025</td><td class="num">$0.25 per clip</td></tr>
-      <tr><td>Pro, $19.99</td><td class="num">$0.060</td><td class="num">$0.020</td><td class="num">$0.20 per clip</td></tr>
-      <tr><td>Ultra, $99.99</td><td class="num">$0.030</td><td class="num">$0.010</td><td class="num">$0.10 per clip</td></tr>
-      <tr><td>Ultra 20x, $199.99</td><td class="num">$0.024</td><td class="num">$0.008</td><td class="num">$0.08 per clip</td></tr>
+      <tr><td data-label="Plan">Plus, $4.99</td><td class="num" data-label="720p Omni Flash3 credits/s">$0.075</td><td class="num" data-label="360p Omni Flash1 credit/s">$0.025</td><td class="num" data-label="Veo 3.1 Lite clip10 credits per 8s">$0.25 per clip</td></tr>
+      <tr><td data-label="Plan">Pro, $19.99</td><td class="num" data-label="720p Omni Flash3 credits/s">$0.060</td><td class="num" data-label="360p Omni Flash1 credit/s">$0.020</td><td class="num" data-label="Veo 3.1 Lite clip10 credits per 8s">$0.20 per clip</td></tr>
+      <tr><td data-label="Plan">Ultra, $99.99</td><td class="num" data-label="720p Omni Flash3 credits/s">$0.030</td><td class="num" data-label="360p Omni Flash1 credit/s">$0.010</td><td class="num" data-label="Veo 3.1 Lite clip10 credits per 8s">$0.10 per clip</td></tr>
+      <tr><td data-label="Plan">Ultra 20x, $199.99</td><td class="num" data-label="720p Omni Flash3 credits/s">$0.024</td><td class="num" data-label="360p Omni Flash1 credit/s">$0.008</td><td class="num" data-label="Veo 3.1 Lite clip10 credits per 8s">$0.08 per clip</td></tr>
     </tbody>
   </table>
 </div>

@@ -32,14 +32,14 @@ image_h: 590
 <h2>What a credit costs on the paid plans</h2>
 <p>Runway sells credits inside monthly plans, and the price per credit falls as the plan grows. Both monthly and annual prices are on the pricing page; annual billing is where the real rate lives.</p>
 <div class="table-wrap">
-  <table>
-    <caption>Runway plans and credit prices, read from runwayml.com/pricing on 13 December 2026. On a phone, scroll the table sideways.</caption>
+  <table class="stack">
+    <caption>Runway plans and credit prices, read from runwayml.com/pricing on 13 December 2026. On a phone each row reads as a label and its value.</caption>
     <thead><tr><th>Plan</th><th class="num">Credits per month</th><th class="num">Monthly price</th><th class="num">$ per credit, monthly</th><th class="num">Annual price</th><th class="num">$ per credit, annual</th></tr></thead>
     <tbody>
-      <tr><td>Free</td><td class="num">125, once</td><td class="num">$0</td><td class="num">—</td><td class="num">—</td><td class="num">—</td></tr>
-      <tr><td>Standard</td><td class="num">625</td><td class="num">$15</td><td class="num">$0.0240</td><td class="num">$12</td><td class="num">$0.0192</td></tr>
-      <tr><td>Pro</td><td class="num">2,250</td><td class="num">$35</td><td class="num">$0.0156</td><td class="num">$28</td><td class="num">$0.0124</td></tr>
-      <tr><td>Max</td><td class="num">9,500</td><td class="num">$95</td><td class="num">$0.0100</td><td class="num">$76</td><td class="num">$0.0080</td></tr>
+      <tr><td data-label="Plan">Free</td><td class="num" data-label="Credits per month">125, once</td><td class="num" data-label="Monthly price">$0</td><td class="num" data-label="$ per credit, monthly">—</td><td class="num" data-label="Annual price">—</td><td class="num" data-label="$ per credit, annual">—</td></tr>
+      <tr><td data-label="Plan">Standard</td><td class="num" data-label="Credits per month">625</td><td class="num" data-label="Monthly price">$15</td><td class="num" data-label="$ per credit, monthly">$0.0240</td><td class="num" data-label="Annual price">$12</td><td class="num" data-label="$ per credit, annual">$0.0192</td></tr>
+      <tr><td data-label="Plan">Pro</td><td class="num" data-label="Credits per month">2,250</td><td class="num" data-label="Monthly price">$35</td><td class="num" data-label="$ per credit, monthly">$0.0156</td><td class="num" data-label="Annual price">$28</td><td class="num" data-label="$ per credit, annual">$0.0124</td></tr>
+      <tr><td data-label="Plan">Max</td><td class="num" data-label="Credits per month">9,500</td><td class="num" data-label="Monthly price">$95</td><td class="num" data-label="$ per credit, monthly">$0.0100</td><td class="num" data-label="Annual price">$76</td><td class="num" data-label="$ per credit, annual">$0.0080</td></tr>
     </tbody>
   </table>
 </div>
@@ -48,17 +48,17 @@ image_h: 590
 <h2>What each model costs</h2>
 <p>Runway publishes credits per five-second generation for the models it compares on its pricing page. Divide by five and you have the per-second rate, which is the only figure that lets you compare a Runway model with a Kling one.</p>
 <div class="table-wrap">
-  <table>
+  <table class="stack">
     <caption>Runway credit cost per model, from the pricing page's model comparison</caption>
     <thead><tr><th>Model</th><th class="num">Credits per 5s</th><th class="num">Credits per second</th><th class="num">Cost per second, Pro annual</th></tr></thead>
     <tbody>
-      <tr><td>Gen-4.5</td><td class="num">60</td><td class="num">12</td><td class="num">$0.149</td></tr>
-      <tr><td>Kling 4.0 at 1080p</td><td class="num">118</td><td class="num">23.6</td><td class="num">$0.293</td></tr>
-      <tr><td>HappyWan at 1080p</td><td class="num">100</td><td class="num">20</td><td class="num">$0.248</td></tr>
-      <tr><td>Aleph 2.0</td><td class="num">140</td><td class="num">28</td><td class="num">$0.347</td></tr>
-      <tr><td>Gen-4 Image at 1080p</td><td class="num">8 per image</td><td class="num">—</td><td class="num">$0.10 per image</td></tr>
-      <tr><td>Gen-4 Image Turbo</td><td class="num">2 per image</td><td class="num">—</td><td class="num">$0.025 per image</td></tr>
-      <tr><td>Nano Banana Pro 2 at 2K</td><td class="num">11 per image</td><td class="num">—</td><td class="num">$0.14 per image</td></tr>
+      <tr><td data-label="Model">Gen-4.5</td><td class="num" data-label="Credits per 5s">60</td><td class="num" data-label="Credits per second">12</td><td class="num" data-label="Cost per second, Pro annual">$0.149</td></tr>
+      <tr><td data-label="Model">Kling 4.0 at 1080p</td><td class="num" data-label="Credits per 5s">118</td><td class="num" data-label="Credits per second">23.6</td><td class="num" data-label="Cost per second, Pro annual">$0.293</td></tr>
+      <tr><td data-label="Model">HappyWan at 1080p</td><td class="num" data-label="Credits per 5s">100</td><td class="num" data-label="Credits per second">20</td><td class="num" data-label="Cost per second, Pro annual">$0.248</td></tr>
+      <tr><td data-label="Model">Aleph 2.0</td><td class="num" data-label="Credits per 5s">140</td><td class="num" data-label="Credits per second">28</td><td class="num" data-label="Cost per second, Pro annual">$0.347</td></tr>
+      <tr><td data-label="Model">Gen-4 Image at 1080p</td><td class="num" data-label="Credits per 5s">8 per image</td><td class="num" data-label="Credits per second">—</td><td class="num" data-label="Cost per second, Pro annual">$0.10 per image</td></tr>
+      <tr><td data-label="Model">Gen-4 Image Turbo</td><td class="num" data-label="Credits per 5s">2 per image</td><td class="num" data-label="Credits per second">—</td><td class="num" data-label="Cost per second, Pro annual">$0.025 per image</td></tr>
+      <tr><td data-label="Model">Nano Banana Pro 2 at 2K</td><td class="num" data-label="Credits per 5s">11 per image</td><td class="num" data-label="Credits per second">—</td><td class="num" data-label="Cost per second, Pro annual">$0.14 per image</td></tr>
     </tbody>
   </table>
 </div>
@@ -67,16 +67,16 @@ image_h: 590
 <h2>What 125 credits buy, itemised</h2>
 <p>This is the part the free plan's marketing skips. At today's published costs, 125 credits is:</p>
 <div class="table-wrap">
-  <table>
+  <table class="stack">
     <caption>125 free credits, spent on one model at a time</caption>
     <thead><tr><th>Spend them on</th><th class="num">What you get</th><th class="num">Credits left</th></tr></thead>
     <tbody>
-      <tr><td>Gen-4.5, five-second clips</td><td class="num">2 clips</td><td class="num">5</td></tr>
-      <tr><td>Kling 4.0 at 1080p</td><td class="num">1 clip</td><td class="num">7</td></tr>
-      <tr><td>HappyWan at 1080p</td><td class="num">1 clip</td><td class="num">25</td></tr>
-      <tr><td>Aleph 2.0</td><td class="num">0 clips, 140 credits each</td><td class="num">125</td></tr>
-      <tr><td>Gen-4 Image Turbo</td><td class="num">62 images</td><td class="num">1</td></tr>
-      <tr><td>Nano Banana Pro 2 at 2K</td><td class="num">11 images</td><td class="num">4</td></tr>
+      <tr><td data-label="Spend them on">Gen-4.5, five-second clips</td><td class="num" data-label="What you get">2 clips</td><td class="num" data-label="Credits left">5</td></tr>
+      <tr><td data-label="Spend them on">Kling 4.0 at 1080p</td><td class="num" data-label="What you get">1 clip</td><td class="num" data-label="Credits left">7</td></tr>
+      <tr><td data-label="Spend them on">HappyWan at 1080p</td><td class="num" data-label="What you get">1 clip</td><td class="num" data-label="Credits left">25</td></tr>
+      <tr><td data-label="Spend them on">Aleph 2.0</td><td class="num" data-label="What you get">0 clips, 140 credits each</td><td class="num" data-label="Credits left">125</td></tr>
+      <tr><td data-label="Spend them on">Gen-4 Image Turbo</td><td class="num" data-label="What you get">62 images</td><td class="num" data-label="Credits left">1</td></tr>
+      <tr><td data-label="Spend them on">Nano Banana Pro 2 at 2K</td><td class="num" data-label="What you get">11 images</td><td class="num" data-label="Credits left">4</td></tr>
     </tbody>
   </table>
 </div>

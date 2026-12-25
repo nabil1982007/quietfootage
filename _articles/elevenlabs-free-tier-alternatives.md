@@ -33,14 +33,14 @@ image_h: 1560
 <h2>What the paid plans cost per minute</h2>
 <p>If you want ElevenLabs specifically, the cheapest legitimate route is Starter at $6 a month, or $5 on annual billing, with a $1 first month. That is a 30,000 credit allowance, about thirty minutes of speech.</p>
 <div class="table-wrap">
-  <table>
-    <caption>ElevenLabs plans, credits and the implied cost per minute of speech. On a phone, scroll the table sideways.</caption>
+  <table class="stack">
+    <caption>ElevenLabs plans, credits and the implied cost per minute of speech. On a phone each row reads as a label and its value.</caption>
     <thead><tr><th>Plan</th><th class="num">Monthly price</th><th class="num">Credits</th><th class="num">Minutes of speech</th><th class="num">$ per minute</th><th>Commercial licence</th></tr></thead>
     <tbody>
-      <tr><td>Free</td><td class="num">$0</td><td class="num">10,000</td><td class="num">~10</td><td class="num">—</td><td>No</td></tr>
-      <tr><td>Starter</td><td class="num">$6 ($5 annual)</td><td class="num">30,000</td><td class="num">~30</td><td class="num">$0.20</td><td>Yes</td></tr>
-      <tr><td>Creator</td><td class="num">$22 ($18.33 annual)</td><td class="num">121,000</td><td class="num">~121</td><td class="num">$0.18</td><td>Yes</td></tr>
-      <tr><td>Pro</td><td class="num">$99 ($82.50 annual)</td><td class="num">600,000</td><td class="num">~600</td><td class="num">$0.17</td><td>Yes</td></tr>
+      <tr><td data-label="Plan">Free</td><td class="num" data-label="Monthly price">$0</td><td class="num" data-label="Credits">10,000</td><td class="num" data-label="Minutes of speech">~10</td><td class="num" data-label="$ per minute">—</td><td data-label="Commercial licence">No</td></tr>
+      <tr><td data-label="Plan">Starter</td><td class="num" data-label="Monthly price">$6 ($5 annual)</td><td class="num" data-label="Credits">30,000</td><td class="num" data-label="Minutes of speech">~30</td><td class="num" data-label="$ per minute">$0.20</td><td data-label="Commercial licence">Yes</td></tr>
+      <tr><td data-label="Plan">Creator</td><td class="num" data-label="Monthly price">$22 ($18.33 annual)</td><td class="num" data-label="Credits">121,000</td><td class="num" data-label="Minutes of speech">~121</td><td class="num" data-label="$ per minute">$0.18</td><td data-label="Commercial licence">Yes</td></tr>
+      <tr><td data-label="Plan">Pro</td><td class="num" data-label="Monthly price">$99 ($82.50 annual)</td><td class="num" data-label="Credits">600,000</td><td class="num" data-label="Minutes of speech">~600</td><td class="num" data-label="$ per minute">$0.17</td><td data-label="Commercial licence">Yes</td></tr>
     </tbody>
   </table>
 </div>
@@ -50,17 +50,17 @@ image_h: 1560
 <h2>Three alternatives with published prices</h2>
 <p>All three are pay-as-you-go APIs billed per character or per second of audio, with no subscription and no attribution requirement. Prices are from each vendor's own pricing page today.</p>
 <div class="table-wrap">
-  <table>
-    <caption>Text-to-speech prices per million characters, and the implied cost per minute at 1,000 characters a minute. On a phone, scroll the table sideways.</caption>
+  <table class="stack">
+    <caption>Text-to-speech prices per million characters, and the implied cost per minute at 1,000 characters a minute. On a phone each row reads as a label and its value.</caption>
     <thead><tr><th>Service and model</th><th class="num">$ per 1M characters</th><th class="num">$ per minute</th><th>Notes</th></tr></thead>
     <tbody>
-      <tr><td>Amazon Polly, Standard</td><td class="num">$4.00</td><td class="num">$0.004</td><td>Free tier includes 5 million characters a month</td></tr>
-      <tr><td>Amazon Polly, Neural</td><td class="num">$16.00</td><td class="num">$0.016</td><td>Free tier 1 million characters a month for the first 12 months</td></tr>
-      <tr><td>Amazon Polly, Generative</td><td class="num">$30.00</td><td class="num">$0.030</td><td>Newest voices, same API</td></tr>
-      <tr><td>Google Gemini 3.8 Flash-Lite TTS</td><td class="num">$6.00 per 1M audio tokens</td><td class="num">$0.009</td><td>Google quotes $0.0015 per 10 seconds through 31 December 2026</td></tr>
-      <tr><td>Google Gemini 3.8 Flash TTS</td><td class="num">$9.00 per 1M audio tokens</td><td class="num">$0.0135</td><td>$0.00225 per 10 seconds now, doubling on 1 January 2027</td></tr>
-      <tr><td>MiniMax speech-2.8-turbo</td><td class="num">$60.00</td><td class="num">$0.060</td><td>Cloning $1.50 per voice, voice design $3</td></tr>
-      <tr><td>MiniMax speech-2.8-hd</td><td class="num">$100.00</td><td class="num">$0.100</td><td>Same features, higher quality tier</td></tr>
+      <tr><td data-label="Service and model">Amazon Polly, Standard</td><td class="num" data-label="$ per 1M characters">$4.00</td><td class="num" data-label="$ per minute">$0.004</td><td data-label="Notes">Free tier includes 5 million characters a month</td></tr>
+      <tr><td data-label="Service and model">Amazon Polly, Neural</td><td class="num" data-label="$ per 1M characters">$16.00</td><td class="num" data-label="$ per minute">$0.016</td><td data-label="Notes">Free tier 1 million characters a month for the first 12 months</td></tr>
+      <tr><td data-label="Service and model">Amazon Polly, Generative</td><td class="num" data-label="$ per 1M characters">$30.00</td><td class="num" data-label="$ per minute">$0.030</td><td data-label="Notes">Newest voices, same API</td></tr>
+      <tr><td data-label="Service and model">Google Gemini 3.8 Flash-Lite TTS</td><td class="num" data-label="$ per 1M characters">$6.00 per 1M audio tokens</td><td class="num" data-label="$ per minute">$0.009</td><td data-label="Notes">Google quotes $0.0015 per 10 seconds through 31 December 2026</td></tr>
+      <tr><td data-label="Service and model">Google Gemini 3.8 Flash TTS</td><td class="num" data-label="$ per 1M characters">$9.00 per 1M audio tokens</td><td class="num" data-label="$ per minute">$0.0135</td><td data-label="Notes">$0.00225 per 10 seconds now, doubling on 1 January 2027</td></tr>
+      <tr><td data-label="Service and model">MiniMax speech-2.8-turbo</td><td class="num" data-label="$ per 1M characters">$60.00</td><td class="num" data-label="$ per minute">$0.060</td><td data-label="Notes">Cloning $1.50 per voice, voice design $3</td></tr>
+      <tr><td data-label="Service and model">MiniMax speech-2.8-hd</td><td class="num" data-label="$ per 1M characters">$100.00</td><td class="num" data-label="$ per minute">$0.100</td><td data-label="Notes">Same features, higher quality tier</td></tr>
     </tbody>
   </table>
 </div>

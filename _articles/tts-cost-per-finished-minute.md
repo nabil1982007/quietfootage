@@ -25,23 +25,23 @@ image_h: 746
 
 <h2>What each vendor publishes</h2>
 <div class="table-wrap">
-  <table>
+  <table class="stack">
     <caption>Published rates converted to one unit. Read on 14 December 2026, in US dollars.</caption>
     <thead><tr><th>Vendor and voice</th><th>Published rate</th><th>Per 1,000 characters</th><th>Per finished minute</th></tr></thead>
     <tbody>
-      <tr><td>ElevenLabs Starter</td><td>$6 a month for 30,000 credits</td><td>$0.200</td><td>$0.20</td></tr>
-      <tr><td>ElevenLabs Creator</td><td>$22 a month for 121,000 credits</td><td>$0.182</td><td>$0.18</td></tr>
-      <tr><td>ElevenLabs Pro</td><td>$99 a month for 600,000 credits</td><td>$0.165</td><td>$0.17</td></tr>
-      <tr><td>ElevenLabs Scale</td><td>$299 a month for 1,800,000 credits</td><td>$0.166</td><td>$0.17</td></tr>
-      <tr><td>ElevenLabs Business</td><td>$990 a month for 6,000,000 credits</td><td>$0.165</td><td>$0.17</td></tr>
-      <tr><td>Google Standard or WaveNet</td><td>$4 per 1 million characters</td><td>$0.004</td><td>$0.004</td></tr>
-      <tr><td>Google Neural2</td><td>$16 per 1 million characters</td><td>$0.016</td><td>$0.016</td></tr>
-      <tr><td>Google Chirp 3: HD</td><td>$30 per 1 million characters</td><td>$0.030</td><td>$0.030</td></tr>
-      <tr><td>Google Studio</td><td>$160 per 1 million characters</td><td>$0.160</td><td>$0.16</td></tr>
-      <tr><td>Amazon Polly Standard</td><td>$4 per 1 million characters</td><td>$0.004</td><td>$0.004</td></tr>
-      <tr><td>Amazon Polly Neural</td><td>$16 per 1 million characters</td><td>$0.016</td><td>$0.016</td></tr>
-      <tr><td>Amazon Polly Generative</td><td>$30 per 1 million characters</td><td>$0.030</td><td>$0.030</td></tr>
-      <tr><td>Amazon Polly Long-form</td><td>$100 per 1 million characters</td><td>$0.100</td><td>$0.10</td></tr>
+      <tr><td data-label="Vendor and voice">ElevenLabs Starter</td><td data-label="Published rate">$6 a month for 30,000 credits</td><td data-label="Per 1,000 characters">$0.200</td><td data-label="Per finished minute">$0.20</td></tr>
+      <tr><td data-label="Vendor and voice">ElevenLabs Creator</td><td data-label="Published rate">$22 a month for 121,000 credits</td><td data-label="Per 1,000 characters">$0.182</td><td data-label="Per finished minute">$0.18</td></tr>
+      <tr><td data-label="Vendor and voice">ElevenLabs Pro</td><td data-label="Published rate">$99 a month for 600,000 credits</td><td data-label="Per 1,000 characters">$0.165</td><td data-label="Per finished minute">$0.17</td></tr>
+      <tr><td data-label="Vendor and voice">ElevenLabs Scale</td><td data-label="Published rate">$299 a month for 1,800,000 credits</td><td data-label="Per 1,000 characters">$0.166</td><td data-label="Per finished minute">$0.17</td></tr>
+      <tr><td data-label="Vendor and voice">ElevenLabs Business</td><td data-label="Published rate">$990 a month for 6,000,000 credits</td><td data-label="Per 1,000 characters">$0.165</td><td data-label="Per finished minute">$0.17</td></tr>
+      <tr><td data-label="Vendor and voice">Google Standard or WaveNet</td><td data-label="Published rate">$4 per 1 million characters</td><td data-label="Per 1,000 characters">$0.004</td><td data-label="Per finished minute">$0.004</td></tr>
+      <tr><td data-label="Vendor and voice">Google Neural2</td><td data-label="Published rate">$16 per 1 million characters</td><td data-label="Per 1,000 characters">$0.016</td><td data-label="Per finished minute">$0.016</td></tr>
+      <tr><td data-label="Vendor and voice">Google Chirp 3: HD</td><td data-label="Published rate">$30 per 1 million characters</td><td data-label="Per 1,000 characters">$0.030</td><td data-label="Per finished minute">$0.030</td></tr>
+      <tr><td data-label="Vendor and voice">Google Studio</td><td data-label="Published rate">$160 per 1 million characters</td><td data-label="Per 1,000 characters">$0.160</td><td data-label="Per finished minute">$0.16</td></tr>
+      <tr><td data-label="Vendor and voice">Amazon Polly Standard</td><td data-label="Published rate">$4 per 1 million characters</td><td data-label="Per 1,000 characters">$0.004</td><td data-label="Per finished minute">$0.004</td></tr>
+      <tr><td data-label="Vendor and voice">Amazon Polly Neural</td><td data-label="Published rate">$16 per 1 million characters</td><td data-label="Per 1,000 characters">$0.016</td><td data-label="Per finished minute">$0.016</td></tr>
+      <tr><td data-label="Vendor and voice">Amazon Polly Generative</td><td data-label="Published rate">$30 per 1 million characters</td><td data-label="Per 1,000 characters">$0.030</td><td data-label="Per finished minute">$0.030</td></tr>
+      <tr><td data-label="Vendor and voice">Amazon Polly Long-form</td><td data-label="Published rate">$100 per 1 million characters</td><td data-label="Per 1,000 characters">$0.100</td><td data-label="Per finished minute">$0.10</td></tr>
     </tbody>
   </table>
 </div>

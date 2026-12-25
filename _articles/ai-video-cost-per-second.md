@@ -24,67 +24,67 @@ image_h: 790
 
 <h2 id="published-rates">Published price, per second of output</h2>
 <div class="table-wrap">
-  <table>
-    <caption>Rates as published, converted to US dollars per second of generated video. Read 13 December 2026. On a phone, scroll the table sideways.</caption>
+  <table class="stack">
+    <caption>Rates as published, converted to US dollars per second of generated video. Read 13 December 2026. On a phone each row reads as a label and its value.</caption>
     <thead>
       <tr><th>Tool and model</th><th>How it is sold</th><th class="num">$/s at the cheap tier</th><th class="num">$/s at 1080p-class</th><th class="num">$/s at the top tier</th></tr>
     </thead>
     <tbody>
       <tr>
-        <td>Kling AI, VIDEO 3.0 (app)</td>
-        <td>6 to 12 credits a second</td>
-        <td class="num">$0.08<br><small>720p, no audio</small></td>
-        <td class="num">$0.11<br><small>1080p, no audio</small></td>
-        <td class="num">$0.40<br><small>native 4K</small></td>
+        <td data-label="Tool and model">Kling AI, VIDEO 3.0 (app)</td>
+        <td data-label="How it is sold">6 to 12 credits a second</td>
+        <td class="num" data-label="$/s at the cheap tier">$0.08<br><small>720p, no audio</small></td>
+        <td class="num" data-label="$/s at 1080p-class">$0.11<br><small>1080p, no audio</small></td>
+        <td class="num" data-label="$/s at the top tier">$0.40<br><small>native 4K</small></td>
       </tr>
       <tr>
-        <td>Kling AI, Kling-V3 (API)</td>
-        <td>Per second, pay as you go</td>
-        <td class="num">$0.084<br><small>standard, no audio</small></td>
-        <td class="num">$0.126<br><small>standard, with audio</small></td>
-        <td class="num">$0.42<br><small>4K</small></td>
+        <td data-label="Tool and model">Kling AI, Kling-V3 (API)</td>
+        <td data-label="How it is sold">Per second, pay as you go</td>
+        <td class="num" data-label="$/s at the cheap tier">$0.084<br><small>standard, no audio</small></td>
+        <td class="num" data-label="$/s at 1080p-class">$0.126<br><small>standard, with audio</small></td>
+        <td class="num" data-label="$/s at the top tier">$0.42<br><small>4K</small></td>
       </tr>
       <tr>
-        <td>Runway, Gen-4.5</td>
-        <td>60 credits per 5 seconds</td>
-        <td class="num">$0.10 to $0.29<br><small>12 credits a second</small></td>
-        <td class="num">same rate</td>
-        <td class="num">—</td>
+        <td data-label="Tool and model">Runway, Gen-4.5</td>
+        <td data-label="How it is sold">60 credits per 5 seconds</td>
+        <td class="num" data-label="$/s at the cheap tier">$0.10 to $0.29<br><small>12 credits a second</small></td>
+        <td class="num" data-label="$/s at 1080p-class">same rate</td>
+        <td class="num" data-label="$/s at the top tier">—</td>
       </tr>
       <tr>
-        <td>Google, Gemini Omni 1.2 Flash</td>
-        <td>Output tokens, quoted as an effective price per second</td>
-        <td class="num">$0.07<br><small>720p</small></td>
-        <td class="num">$0.10<br><small>1080p upsampled</small></td>
-        <td class="num">$0.21<br><small>4K upsampled</small></td>
+        <td data-label="Tool and model">Google, Gemini Omni 1.2 Flash</td>
+        <td data-label="How it is sold">Output tokens, quoted as an effective price per second</td>
+        <td class="num" data-label="$/s at the cheap tier">$0.07<br><small>720p</small></td>
+        <td class="num" data-label="$/s at 1080p-class">$0.10<br><small>1080p upsampled</small></td>
+        <td class="num" data-label="$/s at the top tier">$0.21<br><small>4K upsampled</small></td>
       </tr>
       <tr>
-        <td>MiniMax, H3</td>
-        <td>Per second, pay as you go</td>
-        <td class="num">$0.08<br><small>768p</small></td>
-        <td class="num">$0.13<br><small>2K</small></td>
-        <td class="num">$0.04<br><small>H3-Lite, 480p</small></td>
+        <td data-label="Tool and model">MiniMax, H3</td>
+        <td data-label="How it is sold">Per second, pay as you go</td>
+        <td class="num" data-label="$/s at the cheap tier">$0.08<br><small>768p</small></td>
+        <td class="num" data-label="$/s at 1080p-class">$0.13<br><small>2K</small></td>
+        <td class="num" data-label="$/s at the top tier">$0.04<br><small>H3-Lite, 480p</small></td>
       </tr>
       <tr>
-        <td>Luma, Ray 3.2</td>
-        <td>20 or 80 credits per 5 seconds</td>
-        <td class="num">$0.06<br><small>720p</small></td>
-        <td class="num">$0.24<br><small>1080p</small></td>
-        <td class="num">—</td>
+        <td data-label="Tool and model">Luma, Ray 3.2</td>
+        <td data-label="How it is sold">20 or 80 credits per 5 seconds</td>
+        <td class="num" data-label="$/s at the cheap tier">$0.06<br><small>720p</small></td>
+        <td class="num" data-label="$/s at 1080p-class">$0.24<br><small>1080p</small></td>
+        <td class="num" data-label="$/s at the top tier">—</td>
       </tr>
       <tr>
-        <td>Pika (Pika 2.5, H3 Flex)</td>
-        <td>10 or 20 credits per clip</td>
-        <td class="num">$0.033 to $0.067<br><small>768p / 720p</small></td>
-        <td class="num">—</td>
-        <td class="num">—</td>
+        <td data-label="Tool and model">Pika (Pika 2.5, H3 Flex)</td>
+        <td data-label="How it is sold">10 or 20 credits per clip</td>
+        <td class="num" data-label="$/s at the cheap tier">$0.033 to $0.067<br><small>768p / 720p</small></td>
+        <td class="num" data-label="$/s at 1080p-class">—</td>
+        <td class="num" data-label="$/s at the top tier">—</td>
       </tr>
       <tr>
-        <td>Seedance 2.5 (BytePlus ModelArk)</td>
-        <td>Per second, priced by resolution</td>
-        <td class="num">$0.103<br><small>480p</small></td>
-        <td class="num">$0.57<br><small>1080p</small></td>
-        <td class="num">$0.91<br><small>4K</small></td>
+        <td data-label="Tool and model">Seedance 2.5 (BytePlus ModelArk)</td>
+        <td data-label="How it is sold">Per second, priced by resolution</td>
+        <td class="num" data-label="$/s at the cheap tier">$0.103<br><small>480p</small></td>
+        <td class="num" data-label="$/s at 1080p-class">$0.57<br><small>1080p</small></td>
+        <td class="num" data-label="$/s at the top tier">$0.91<br><small>4K</small></td>
       </tr>
     </tbody>
   </table>
@@ -94,20 +94,20 @@ image_h: 790
 
 <h2 id="after-retakes">The same table after retakes</h2>
 <div class="table-wrap">
-  <table>
-    <caption>Cost per second you keep, assuming three generations per keeper. The assumption is mine, not the vendor's. On a phone, scroll the table sideways.</caption>
+  <table class="stack">
+    <caption>Cost per second you keep, assuming three generations per keeper. The assumption is mine, not the vendor's. On a phone each row reads as a label and its value.</caption>
     <thead>
       <tr><th>Tool and model</th><th class="num">$/usable second, cheap tier</th><th class="num">$/usable second, 1080p-class</th></tr>
     </thead>
     <tbody>
-      <tr><td>Kling AI, VIDEO 3.0 (app, Standard)</td><td class="num">$0.24</td><td class="num">$0.48</td></tr>
-      <tr><td>Kling AI, Kling-V3 (API)</td><td class="num">$0.25</td><td class="num">$0.38</td></tr>
-      <tr><td>Runway, Gen-4.5 (Max plan)</td><td class="num">$0.29</td><td class="num">$0.29</td></tr>
-      <tr><td>Google, Gemini Omni 1.2 Flash</td><td class="num">$0.21</td><td class="num">$0.31</td></tr>
-      <tr><td>MiniMax, H3</td><td class="num">$0.24</td><td class="num">$0.39</td></tr>
-      <tr><td>Luma, Ray 3.2</td><td class="num">$0.18</td><td class="num">$0.72</td></tr>
-      <tr><td>Pika (H3 Flex / Pika 2.5)</td><td class="num">$0.10 to $0.20</td><td class="num">—</td></tr>
-      <tr><td>Seedance 2.5 (BytePlus)</td><td class="num">$0.31<br><small>480p</small></td><td class="num">$1.71</td></tr>
+      <tr><td data-label="Tool and model">Kling AI, VIDEO 3.0 (app, Standard)</td><td class="num" data-label="$/usable second, cheap tier">$0.24</td><td class="num" data-label="$/usable second, 1080p-class">$0.48</td></tr>
+      <tr><td data-label="Tool and model">Kling AI, Kling-V3 (API)</td><td class="num" data-label="$/usable second, cheap tier">$0.25</td><td class="num" data-label="$/usable second, 1080p-class">$0.38</td></tr>
+      <tr><td data-label="Tool and model">Runway, Gen-4.5 (Max plan)</td><td class="num" data-label="$/usable second, cheap tier">$0.29</td><td class="num" data-label="$/usable second, 1080p-class">$0.29</td></tr>
+      <tr><td data-label="Tool and model">Google, Gemini Omni 1.2 Flash</td><td class="num" data-label="$/usable second, cheap tier">$0.21</td><td class="num" data-label="$/usable second, 1080p-class">$0.31</td></tr>
+      <tr><td data-label="Tool and model">MiniMax, H3</td><td class="num" data-label="$/usable second, cheap tier">$0.24</td><td class="num" data-label="$/usable second, 1080p-class">$0.39</td></tr>
+      <tr><td data-label="Tool and model">Luma, Ray 3.2</td><td class="num" data-label="$/usable second, cheap tier">$0.18</td><td class="num" data-label="$/usable second, 1080p-class">$0.72</td></tr>
+      <tr><td data-label="Tool and model">Pika (H3 Flex / Pika 2.5)</td><td class="num" data-label="$/usable second, cheap tier">$0.10 to $0.20</td><td class="num" data-label="$/usable second, 1080p-class">—</td></tr>
+      <tr><td data-label="Tool and model">Seedance 2.5 (BytePlus)</td><td class="num" data-label="$/usable second, cheap tier">$0.31<br><small>480p</small></td><td class="num" data-label="$/usable second, 1080p-class">$1.71</td></tr>
     </tbody>
   </table>
 </div>
@@ -130,18 +130,18 @@ image_h: 790
 <h2 id="one-project">One project, costed end to end</h2>
 <p>Take a 60-second video at 720p, three takes per clip, so 180 seconds of output to generate. Same job, different tools:</p>
 <div class="table-wrap">
-  <table>
-    <caption>60 seconds of finished video at 720p, three takes per keeper. On a phone, scroll the table sideways.</caption>
+  <table class="stack">
+    <caption>60 seconds of finished video at 720p, three takes per keeper. On a phone each row reads as a label and its value.</caption>
     <thead><tr><th>Tool</th><th class="num">Generation cost</th><th class="num">What you actually have to buy</th></tr></thead>
     <tbody>
-      <tr><td>Google, Gemini Omni 1.2 Flash</td><td class="num">$12.60</td><td class="num">$12.60, pay as you go</td></tr>
-      <tr><td>Pika, Pika 2.5</td><td class="num">$12.00</td><td class="num">$10 Starter, plus a credit pack</td></tr>
-      <tr><td>MiniMax, H3 at 768p</td><td class="num">$14.40</td><td class="num">$14.40, pay as you go</td></tr>
-      <tr><td>Kling AI, API</td><td class="num">$15.12</td><td class="num">$15.12, pay as you go</td></tr>
-      <tr><td>Runway, Gen-4.5 on Max</td><td class="num">$17.28</td><td class="num">$76 a month</td></tr>
-      <tr><td>Luma, Ray 3.2</td><td class="num">$10.80</td><td class="num">$30 a month</td></tr>
-      <tr><td>Kling AI, app on Standard</td><td class="num">$14.40</td><td class="num">$32.56 a month (Pro: 1,080 credits)</td></tr>
-      <tr><td>Seedance 2.5 at 720p</td><td class="num">$41.58</td><td class="num">$41.58, pay as you go</td></tr>
+      <tr><td data-label="Tool">Google, Gemini Omni 1.2 Flash</td><td class="num" data-label="Generation cost">$12.60</td><td class="num" data-label="What you actually have to buy">$12.60, pay as you go</td></tr>
+      <tr><td data-label="Tool">Pika, Pika 2.5</td><td class="num" data-label="Generation cost">$12.00</td><td class="num" data-label="What you actually have to buy">$10 Starter, plus a credit pack</td></tr>
+      <tr><td data-label="Tool">MiniMax, H3 at 768p</td><td class="num" data-label="Generation cost">$14.40</td><td class="num" data-label="What you actually have to buy">$14.40, pay as you go</td></tr>
+      <tr><td data-label="Tool">Kling AI, API</td><td class="num" data-label="Generation cost">$15.12</td><td class="num" data-label="What you actually have to buy">$15.12, pay as you go</td></tr>
+      <tr><td data-label="Tool">Runway, Gen-4.5 on Max</td><td class="num" data-label="Generation cost">$17.28</td><td class="num" data-label="What you actually have to buy">$76 a month</td></tr>
+      <tr><td data-label="Tool">Luma, Ray 3.2</td><td class="num" data-label="Generation cost">$10.80</td><td class="num" data-label="What you actually have to buy">$30 a month</td></tr>
+      <tr><td data-label="Tool">Kling AI, app on Standard</td><td class="num" data-label="Generation cost">$14.40</td><td class="num" data-label="What you actually have to buy">$32.56 a month (Pro: 1,080 credits)</td></tr>
+      <tr><td data-label="Tool">Seedance 2.5 at 720p</td><td class="num" data-label="Generation cost">$41.58</td><td class="num" data-label="What you actually have to buy">$41.58, pay as you go</td></tr>
     </tbody>
   </table>
 </div>

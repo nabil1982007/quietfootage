@@ -185,3 +185,18 @@ p.empty{font-size:.92rem;color:var(--muted);margin:0 0 1.7rem}
   th,td{padding:.42rem .45rem}
   caption{padding:.5rem .55rem}
 }
+
+/* phone: a wide price table becomes a stack of label and value rows instead of a sideways scroll */
+@media (max-width:30rem){
+  .table-wrap:has(table.stack){border:0;background:transparent;border-radius:0}
+  table.stack{font-size:.95rem;display:block;width:100%}
+  table.stack caption{display:block;padding:.2rem .1rem .6rem}
+  table.stack thead{display:none}
+  table.stack tbody{display:block}
+  table.stack tr{display:block;border:1px solid var(--line);border-radius:.7rem;background:var(--surface);margin:0 0 .55rem;padding:.45rem .15rem}
+  table.stack td{display:flex;justify-content:space-between;align-items:baseline;gap:.9rem;border:0;padding:.26rem .6rem;text-align:left}
+  table.stack td::before{content:attr(data-label);color:var(--muted);font-size:.86rem;line-height:1.35;flex:0 1 auto;max-width:52%}
+  table.stack td.num{text-align:right;font-variant-numeric:tabular-nums}
+  table.stack td:first-child{font-weight:600}
+  table.stack td:first-child::before{font-weight:400}
+}

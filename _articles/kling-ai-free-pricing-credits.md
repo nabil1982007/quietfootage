@@ -33,14 +33,14 @@ image_h: 1072
 <h2 id="credit-rates">What a credit buys depends on three switches</h2>
 <p>Kling bills video by the second. The credit rate per second changes with resolution, native audio and voice control. From the VIDEO 3.0 model guide:</p>
 <div class="table-wrap">
-  <table>
+  <table class="stack">
     <caption>Kling VIDEO 3.0 credit rate, per second of output</caption>
     <thead><tr><th>Mode</th><th class="num">720p</th><th class="num">1080p</th></tr></thead>
     <tbody>
-      <tr><td>No native audio</td><td class="num">6 credits</td><td class="num">8 credits</td></tr>
-      <tr><td>Native audio</td><td class="num">9 credits</td><td class="num">12 credits</td></tr>
-      <tr><td>Voice control (add-on)</td><td class="num">+2 credits</td><td class="num">+2 credits</td></tr>
-      <tr><td>Native 4K output</td><td class="num" colspan="2">30 credits</td></tr>
+      <tr><td data-label="Mode">No native audio</td><td class="num" data-label="720p">6 credits</td><td class="num" data-label="1080p">8 credits</td></tr>
+      <tr><td data-label="Mode">Native audio</td><td class="num" data-label="720p">9 credits</td><td class="num" data-label="1080p">12 credits</td></tr>
+      <tr><td data-label="Mode">Voice control (add-on)</td><td class="num" data-label="720p">+2 credits</td><td class="num" data-label="1080p">+2 credits</td></tr>
+      <tr><td data-label="Mode">Native 4K output</td><td class="num" colspan="2">30 credits</td></tr>
     </tbody>
   </table>
 </div>
@@ -49,17 +49,17 @@ image_h: 1072
 
 <h2 id="plans">The plans, at the price you renew at</h2>
 <div class="table-wrap">
-  <table>
-    <caption>Kling AI plans, read from the membership page on 13 December 2026. On a phone, scroll the table sideways.</caption>
+  <table class="stack">
+    <caption>Kling AI plans, read from the membership page on 13 December 2026. On a phone each row reads as a label and its value.</caption>
     <thead>
       <tr><th>Plan</th><th class="num">Credits / month</th><th class="num">First month</th><th class="num">Renews at</th><th class="num">$ per 100 credits at renewal</th><th>Unlocks</th></tr>
     </thead>
     <tbody>
-      <tr><td>Basic</td><td class="num">none</td><td class="num">$0</td><td class="num">$0</td><td class="num">—</td><td>720p, watermark, no commercial use</td></tr>
-      <tr><td>Standard</td><td class="num">660</td><td class="num">$6.99</td><td class="num">$8.80</td><td class="num">$1.33</td><td>1080p, watermark removal, commercial use</td></tr>
-      <tr><td>Pro</td><td class="num">3,000</td><td class="num">$25.99</td><td class="num">$32.56</td><td class="num">$1.09</td><td>Up to 4 videos per generation</td></tr>
-      <tr><td>Premier</td><td class="num">18,000</td><td class="num">$144.99</td><td class="num">$181.99</td><td class="num">$1.01</td><td>Dolby Vision early access</td></tr>
-      <tr><td>Ultra+</td><td class="num">57,000</td><td class="num">$432.99</td><td class="num">$544.99</td><td class="num">$0.96</td><td>Priority access to new features</td></tr>
+      <tr><td data-label="Plan">Basic</td><td class="num" data-label="Credits / month">none</td><td class="num" data-label="First month">$0</td><td class="num" data-label="Renews at">$0</td><td class="num" data-label="$ per 100 credits at renewal">—</td><td data-label="Unlocks">720p, watermark, no commercial use</td></tr>
+      <tr><td data-label="Plan">Standard</td><td class="num" data-label="Credits / month">660</td><td class="num" data-label="First month">$6.99</td><td class="num" data-label="Renews at">$8.80</td><td class="num" data-label="$ per 100 credits at renewal">$1.33</td><td data-label="Unlocks">1080p, watermark removal, commercial use</td></tr>
+      <tr><td data-label="Plan">Pro</td><td class="num" data-label="Credits / month">3,000</td><td class="num" data-label="First month">$25.99</td><td class="num" data-label="Renews at">$32.56</td><td class="num" data-label="$ per 100 credits at renewal">$1.09</td><td data-label="Unlocks">Up to 4 videos per generation</td></tr>
+      <tr><td data-label="Plan">Premier</td><td class="num" data-label="Credits / month">18,000</td><td class="num" data-label="First month">$144.99</td><td class="num" data-label="Renews at">$181.99</td><td class="num" data-label="$ per 100 credits at renewal">$1.01</td><td data-label="Unlocks">Dolby Vision early access</td></tr>
+      <tr><td data-label="Plan">Ultra+</td><td class="num" data-label="Credits / month">57,000</td><td class="num" data-label="First month">$432.99</td><td class="num" data-label="Renews at">$544.99</td><td class="num" data-label="$ per 100 credits at renewal">$0.96</td><td data-label="Unlocks">Priority access to new features</td></tr>
     </tbody>
   </table>
 </div>
@@ -68,16 +68,16 @@ image_h: 1072
 <h2 id="per-video">What one video really costs</h2>
 <p>Convert the credit rates above at renewal prices and the per-clip picture is this:</p>
 <div class="table-wrap">
-  <table>
-    <caption>Cost of one 5-second clip at renewal prices, before retakes. On a phone, scroll the table sideways.</caption>
+  <table class="stack">
+    <caption>Cost of one 5-second clip at renewal prices, before retakes. On a phone each row reads as a label and its value.</caption>
     <thead>
       <tr><th>Plan</th><th class="num">720p silent<br>30 credits</th><th class="num">1080p silent<br>40 credits</th><th class="num">720p + audio<br>45 credits</th><th class="num">1080p + audio<br>60 credits</th><th class="num">4K<br>150 credits</th></tr>
     </thead>
     <tbody>
-      <tr><td>Standard</td><td class="num">$0.40</td><td class="num">$0.53</td><td class="num">$0.60</td><td class="num">$0.80</td><td class="num">$2.00</td></tr>
-      <tr><td>Pro</td><td class="num">$0.33</td><td class="num">$0.43</td><td class="num">$0.49</td><td class="num">$0.65</td><td class="num">$1.63</td></tr>
-      <tr><td>Premier</td><td class="num">$0.30</td><td class="num">$0.40</td><td class="num">$0.45</td><td class="num">$0.61</td><td class="num">$1.52</td></tr>
-      <tr><td>Ultra+</td><td class="num">$0.29</td><td class="num">$0.38</td><td class="num">$0.43</td><td class="num">$0.57</td><td class="num">$1.43</td></tr>
+      <tr><td data-label="Plan">Standard</td><td class="num" data-label="720p silent30 credits">$0.40</td><td class="num" data-label="1080p silent40 credits">$0.53</td><td class="num" data-label="720p + audio45 credits">$0.60</td><td class="num" data-label="1080p + audio60 credits">$0.80</td><td class="num" data-label="4K150 credits">$2.00</td></tr>
+      <tr><td data-label="Plan">Pro</td><td class="num" data-label="720p silent30 credits">$0.33</td><td class="num" data-label="1080p silent40 credits">$0.43</td><td class="num" data-label="720p + audio45 credits">$0.49</td><td class="num" data-label="1080p + audio60 credits">$0.65</td><td class="num" data-label="4K150 credits">$1.63</td></tr>
+      <tr><td data-label="Plan">Premier</td><td class="num" data-label="720p silent30 credits">$0.30</td><td class="num" data-label="1080p silent40 credits">$0.40</td><td class="num" data-label="720p + audio45 credits">$0.45</td><td class="num" data-label="1080p + audio60 credits">$0.61</td><td class="num" data-label="4K150 credits">$1.52</td></tr>
+      <tr><td data-label="Plan">Ultra+</td><td class="num" data-label="720p silent30 credits">$0.29</td><td class="num" data-label="1080p silent40 credits">$0.38</td><td class="num" data-label="720p + audio45 credits">$0.43</td><td class="num" data-label="1080p + audio60 credits">$0.57</td><td class="num" data-label="4K150 credits">$1.43</td></tr>
     </tbody>
   </table>
 </div>

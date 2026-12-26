@@ -8,10 +8,10 @@ card_summary: 'Six steps that set the price before you generate anything: delive
 section: 'AI Workflows & Practical Guides'
 date: 2026-12-26T01:30
 read_time: 8
-image: 'assets/shots/runway-plans-2026-12-26.webp'
-image_alt: 'Runway pricing cards showing Free with 125 one-time credits, Standard at $15 or $12 a month with 625 credits, Pro at $35 or $28 with 2,250 credits, and Max at $95 or $76 with 9,500 credits'
-image_w: 1100
-image_h: 336
+image: 'assets/shots/runway-plans-card-2026-12-26.webp'
+image_alt: 'Runway''s Standard and Pro plan cards showing $12 a month for 625 credits and $28 a month for 2,250 credits on yearly billing'
+image_w: 720
+image_h: 499
 ---
 <figure class="shot">
   <img src="../assets/shots/runway-plans-2026-12-26.webp" alt="Runway pricing cards showing Free with 125 one-time credits, Standard at $15 or $12 a month with 625 credits, Pro at $35 or $28 with 2,250 credits, and Max at $95 or $76 with 9,500 credits" width="1100" height="336" loading="lazy" decoding="async">

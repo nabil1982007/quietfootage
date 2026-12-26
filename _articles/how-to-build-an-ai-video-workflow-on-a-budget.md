@@ -13,7 +13,7 @@ image_alt: 'Runway''s Standard and Pro plan cards showing $12 a month for 625 cr
 image_w: 720
 image_h: 499
 ---
-<figure class="shot">
+<figure class="shot" style="margin-bottom:1.2rem">
   <img src="../assets/shots/runway-plans-2026-12-26.webp" alt="Runway pricing cards showing Free with 125 one-time credits, Standard at $15 or $12 a month with 625 credits, Pro at $35 or $28 with 2,250 credits, and Max at $95 or $76 with 9,500 credits" width="1100" height="336" loading="lazy" decoding="async">
   <figcaption>Runway's plan cards at runwayml.com/pricing, captured 26 December 2026. The struck figures are the monthly price and the solid ones are the yearly price: Standard $15 or $12, Pro $35 or $28, Max $95 or $76. Credits are per month except the free plan's one-time 125. Screenshot from Runway's public page, not from an account.</figcaption>
 </figure>

@@ -14,8 +14,11 @@ image_w: 1232
 image_h: 530
 ---
 <figure class="shot">
-  <img src="../assets/shots/openai-token-prices.webp" alt="OpenAI's price table per one million tokens, showing GPT-6.3 Astra at $8 input and $40 output, GPT-6.2 Sol at $2 and $10, GPT-6.1 Terra at $1 and $5, and GPT-6 Luna at $0.10 and $0.50, with cached input at a fraction of the input price" width="1232" height="530" loading="lazy" decoding="async">
-  <figcaption>OpenAI's API price table at platform.openai.com/docs/pricing, captured 17 December 2026. Screenshot from OpenAI's site, not from an account. Prices can change after that date.</figcaption>
+  <picture>
+    <source media="(max-width:30rem)" srcset="../assets/shots/openai-token-prices-phone.webp">
+    <img src="../assets/shots/openai-token-prices.webp" alt="OpenAI's price table per one million tokens, showing GPT-6.3 Astra at $8 input and $40 output, GPT-6.2 Sol at $2 and $10, GPT-6.1 Terra at $1 and $5, and GPT-6 Luna at $0.10 and $0.50, with cached input at a fraction of the input price" width="1232" height="530" loading="lazy" decoding="async">
+  </picture>
+  <figcaption>OpenAI's API price table at platform.openai.com/docs/pricing, captured 17 December 2026. Screenshot from OpenAI's site, not from an account. Prices can change after that date. On a phone this figure is cropped to the model, input and output columns.</figcaption>
 </figure>
 
 <h2>A token is not a word</h2>

@@ -14,8 +14,11 @@ image_w: 1240
 image_h: 590
 ---
 <figure class="shot">
-  <img src="../assets/shots/runway-pricing-plans.webp" alt="Runway's pricing page showing the Free plan at $0 a month with 125 credits and the Standard plan at $12 a month with 625 credits a month" width="1240" height="590" loading="lazy" decoding="async">
-  <figcaption>Runway's pricing page at runwayml.com/pricing, captured 13 December 2026. Screenshot from Runway's site, not from an account. Prices can change after that date.</figcaption>
+  <picture>
+    <source media="(max-width:30rem)" srcset="../assets/shots/runway-pricing-plans-phone.webp">
+    <img src="../assets/shots/runway-pricing-plans.webp" alt="Runway's pricing page showing the Free plan at $0 a month with 125 credits and the Standard plan at $12 a month with 625 credits a month" width="1240" height="590" loading="lazy" decoding="async">
+  </picture>
+  <figcaption>Runway's pricing page at runwayml.com/pricing, captured 13 December 2026. Screenshot from Runway's site, not from an account. Prices can change after that date. On a phone this figure is cropped to the paid card; the free card beside it is $0 a month with 125 credits once.</figcaption>
 </figure>
 
 <h2>What the free plan includes, and what it does not</h2>

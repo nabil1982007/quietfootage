@@ -14,8 +14,11 @@ image_w: 1436
 image_h: 1314
 ---
 <figure class="shot">
-  <img src="../assets/shots/flow-credit-costs.webp" alt="Google's Flow help page table of credit costs: 1 credit per second at 360p and 3 credits per second at 720p for all users, with clips longer than 10 seconds limited to Google AI Plus, Pro and Ultra subscribers" width="1436" height="1314" loading="lazy" decoding="async">
-  <figcaption>Google's Flow help page on credit costs at support.google.com/flow/answer/16526234, captured 13 December 2026. Screenshot from Google's support site, not from an account. Prices can change after that date.</figcaption>
+  <picture>
+    <source media="(max-width:30rem)" srcset="../assets/shots/flow-credit-costs-phone.webp">
+    <img src="../assets/shots/flow-credit-costs.webp" alt="Google's Flow help page table of credit costs: 1 credit per second at 360p and 3 credits per second at 720p for all users, with clips longer than 10 seconds limited to Google AI Plus, Pro and Ultra subscribers" width="1436" height="1314" loading="lazy" decoding="async">
+  </picture>
+  <figcaption>Google's Flow help page on credit costs at support.google.com/flow/answer/16526234, captured 13 December 2026. Screenshot from Google's support site, not from an account. Prices can change after that date. On a phone this figure is cropped to the resolution and credit-cost columns; the rows are the feature list in the order Google prints it.</figcaption>
 </figure>
 
 <h2>Where Veo actually lives now</h2>

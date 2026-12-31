@@ -14,8 +14,11 @@ image_w: 1740
 image_h: 790
 ---
 <figure class="shot">
-  <img src="../assets/shots/kling-api-per-second-pricing.webp" alt="Kling's API price list for Kling 4.0 video, billed per second of output: 1.0 units per second at 720p, 1.5 at 1080p and 3.5 at 4K with no input video" width="1740" height="790" loading="lazy" decoding="async">
-  <figcaption>Kling's API price list for video at kling.ai/document-api/pricing/base/video, captured 13 December 2026. Screenshot from Kling's developer site, not from an account. Prices can change after that date.</figcaption>
+  <picture>
+    <source media="(max-width:30rem)" srcset="../assets/shots/kling-api-per-second-pricing-phone.webp">
+    <img src="../assets/shots/kling-api-per-second-pricing.webp" alt="Kling's API price list for Kling 4.0 video, billed per second of output: 1.0 units per second at 720p, 1.5 at 1080p and 3.5 at 4K with no input video" width="1740" height="790" loading="lazy" decoding="async">
+  </picture>
+  <figcaption>Kling's API price list for video at kling.ai/document-api/pricing/base/video, captured 13 December 2026. Screenshot from Kling's developer site, not from an account. Prices can change after that date. On a phone this figure is cropped to the three per-second price columns; the row labels are No input video, then With input video at input shorter than output, then With input video at input longer than output.</figcaption>
 </figure>
 
 <h2>The method, so you can argue with it</h2>

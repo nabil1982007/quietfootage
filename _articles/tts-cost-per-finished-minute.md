@@ -14,8 +14,11 @@ image_w: 1232
 image_h: 746
 ---
 <figure class="shot">
-  <img src="../assets/shots/google-tts-prices.webp" alt="Google Cloud's text to speech price table showing WaveNet and Standard voices at 4 dollars per million characters, Neural2 and Polyglot at 16 dollars, and Studio voices at 160 dollars per million characters" width="1232" height="746" loading="lazy" decoding="async">
-  <figcaption>Google Cloud's Text-to-Speech pricing page at cloud.google.com/text-to-speech/pricing, captured 14 December 2026. Screenshot from Google's site, not from an account. Prices can change after that date.</figcaption>
+  <picture>
+    <source media="(max-width:30rem)" srcset="../assets/shots/google-tts-prices-phone.webp">
+    <img src="../assets/shots/google-tts-prices.webp" alt="Google Cloud's text to speech price table showing WaveNet and Standard voices at 4 dollars per million characters, Neural2 and Polyglot at 16 dollars, and Studio voices at 160 dollars per million characters" width="1232" height="746" loading="lazy" decoding="async">
+  </picture>
+  <figcaption>Google Cloud's Text-to-Speech pricing page at cloud.google.com/text-to-speech/pricing, captured 14 December 2026. Screenshot from Google's site, not from an account. Prices can change after that date. On a phone this figure is cropped to the price column; the voice families are in the same order as Google's table, WaveNet, Studio, Standard, Neural2 and Polyglot.</figcaption>
 </figure>
 
 <h2>The unit problem</h2>

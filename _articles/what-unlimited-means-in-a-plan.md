@@ -1,6 +1,6 @@
 ---
 title: 'What "unlimited" means in an AI plan''s terms'
-description: 'Three of the four AI video and voice pricing pages read today use the word unlimited. On each one it sits on a different feature, and on each one the metered unit that governs the work is printed beside it.'
+description: 'On each of four pricing pages the word unlimited sits on a different feature, and the metered unit that governs the work is printed beside it.'
 lede: 'The word unlimited appears on three of the four pricing pages I read today: Descript, Synthesia and HeyGen. ElevenLabs does not use it at all. Where it does appear, it is never attached to the thing you are buying the plan for. It is attached to projects, to captions, to photo avatars, or to a custom-priced Enterprise tier that publishes no numbers.'
 source_note: 'ElevenLabs, Synthesia, HeyGen and Descript pricing pages, all read on 26 December 2026'
 summary: 'Unlimited projects, unlimited photo avatars, unlimited video on a plan with no published price. What the word covers on four pricing pages, and what stays metered next to it.'

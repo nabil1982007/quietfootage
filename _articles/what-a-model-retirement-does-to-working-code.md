@@ -1,6 +1,6 @@
 ---
 title: 'What a model retirement does to working code'
-description: 'OpenAI, Anthropic and Google all publish a shutdown date for the model IDs in your code. Two of them stop answering on that date. The third keeps answering with a different model at a different price, which is the harder failure to notice.'
+description: 'Two vendors stop answering when a model is retired. The third keeps answering with a different model at a different price, which is harder to notice.'
 lede: 'A retired model ID is not an outage. It is a scheduled change to what your code means, announced months ahead on a page nobody has bookmarked. Two of the three vendors below make the request fail when the date arrives. The third keeps answering, with a different model, at a different rate, and the only thing that changed is your bill.'
 source_note: 'OpenAI, Anthropic and Google model deprecation pages, all read on 29 December 2026'
 summary: 'The same request can fail with a 404, stop being accepted, or quietly reroute to a different model at a different rate. What the three deprecation pages actually promise, and the dates they print for the next twelve months.'

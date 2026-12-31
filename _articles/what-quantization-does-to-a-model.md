@@ -1,6 +1,6 @@
 ---
 title: 'What quantization actually does to a model'
-description: 'Quantization stores the weights in fewer bits, which is arithmetic you can check. The speed gain is real but it is one kind of speed, the compression ratio depends on which baseline you quote, and the quality number is missing from the table.'
+description: 'Quantization stores weights in fewer bits, which is arithmetic you can check. The speed gain is real, the ratio depends on the baseline, quality is unmeasured.'
 lede: 'Quantization gets sold as a free lunch: the same model, a quarter of the size, faster on your machine. The first part is arithmetic and the documentation prints it. The speed is real, but it is one specific speed. The "same model" part is the claim with no number beside it.'
 source_note: 'llama.cpp quantization and server documentation, the Hugging Face Transformers quantization and KV-cache docs, and the vLLM quantization docs, all read on 27 December 2026'
 summary: 'An 8B model at 4.9 bits a weight is about 4.9GB, and that much you can check before downloading. The speed gain is decode speed, the compression ratio depends on the baseline, and the quality number is missing.'

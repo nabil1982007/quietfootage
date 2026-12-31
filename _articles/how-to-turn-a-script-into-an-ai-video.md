@@ -1,6 +1,6 @@
 ---
 title: 'How to turn a script into an AI video'
-description: 'Seven steps from a written script to generated footage: cut it into shots the API will accept, set the length in the call rather than the prompt, pick the resolution before you generate, and price every second first. Figures from Google''s and Runway''s own pages, read on 30 December 2026.'
+description: 'Seven steps from script to footage: shots the API accepts, length set in the call not the prompt, resolution before generation, and the price of every second.'
 lede: 'A script is written in scenes. A video model is billed in seconds, and it will not accept a scene that runs longer than its own limit. The whole job is turning one into the other without paying for footage you cannot use: cut the script into shots the model accepts, set each shot''s length in the API call, and do the arithmetic before the first generation rather than after the tenth.'
 source_note: 'Gemini API video documentation and pricing, Runway''s developer pricing page, and OpenAI''s deprecation page, all read on 30 December 2026'
 summary: 'Seven steps from a script to generated footage, with the duration limits, the resolution price ladder and the arithmetic done before the first generation.'

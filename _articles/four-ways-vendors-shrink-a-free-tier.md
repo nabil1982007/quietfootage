@@ -1,6 +1,6 @@
 ---
 title: 'Four ways a free tier is smaller than it looks'
-description: 'A monthly allowance, a one-time grant, a daily cap and a model that is simply not on the free plan. Each is a different mechanism, and each one takes away something different. Read from the vendors'' own plan pages on 23 December 2026.'
+description: 'A monthly allowance, a one-time grant, a daily cap, and a model simply not on the free plan: four mechanisms, each taking away something different.'
 lede: 'Free tiers are not small versions of the paid plan. Each one is cut down by a different mechanism, and the mechanism decides what you can actually finish. A monthly allowance rewards patience, a one-time grant runs out, a daily cap cannot be saved up, and a model that is not on the free tier at all is not a limit but a wall.'
 source_note: 'ElevenLabs, Runway, Suno and Google Gemini plan and pricing pages, plus Runway''s credits-by-model table and Suno''s file-format help, all read on 23 December 2026'
 summary: 'ElevenLabs gives 10k credits a month, Runway 125 credits once, Suno 50 a day, and Gemini does not put its newest model on the free tier at all. Four different mechanisms, four different things they take away.'

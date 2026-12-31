@@ -1,6 +1,6 @@
 ---
 title: 'Kling AI free, pricing and credits: what a video really costs'
-description: 'What Kling AI''s free tier actually includes, what a credit is worth on each plan at renewal prices, what a five-second clip costs at every setting, and where the monthly allowance runs out.'
+description: 'What Kling''s free tier includes, what a credit is worth on each plan at renewal prices, and what a five-second clip costs at every setting.'
 lede: 'Kling sells credits, not videos. The plan page shows a monthly price and a credit allowance; the model guide shows a credit rate per second; neither page tells you what a finished clip costs. This article puts the two together, at the prices you renew at rather than the prices you sign up at.'
 source_note: 'Prices read from Kling''s own pages on 13 December 2026'
 summary: 'What the free tier actually gives you, what a credit is worth on each plan, and where the monthly allowance runs out. Prices read from Kling''s own pages on 13 December 2026.'

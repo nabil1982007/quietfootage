@@ -1,6 +1,6 @@
 ---
 title: 'Runway free plan and credits: what 125 credits actually buy'
-description: 'Runway''s free plan gives 125 credits once, watermarks every video, and cannot be topped up. Here is exactly what those credits buy, what each model costs, and what a real project needs.'
+description: 'Runway''s free plan gives 125 credits once, watermarks every video and cannot be topped up. What those credits buy, and what a real project needs.'
 lede: 'Runway''s free plan is 125 credits, paid once, and every video it makes carries a Runway watermark. On the current model list that is two five-second clips on Gen-4.5, or one clip on most of the others. It is a demo, not a free tier, and the numbers below show exactly where it stops.'
 source_note: 'Runway''s own pages, read on 13 December 2026'
 summary: 'The one-time 125 credits, the watermark, and the credit cost of every model on Runway''s own comparison table.'

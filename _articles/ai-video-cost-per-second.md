@@ -1,6 +1,6 @@
 ---
 title: 'What AI video really costs per second'
-description: 'Seven AI video tools, their published per-second rates, and the same retake maths applied to each: dollars per second of output, then dollars per second you actually keep.'
+description: 'Seven AI video tools at their published per-second rates, then the same retake maths on each: dollars per second of output, and per second you keep.'
 lede: 'Monthly prices tell you what a tool costs to own. Per-second prices tell you what it costs to use. Only the second number lets you compare a credit plan, a dollar-billed API and a consumer app in the same sentence, so that is the number below, for seven tools, followed by what those seconds cost once you count the takes you throw away.'
 source_note: 'Every rate read from the vendor''s own page on 13 December 2026'
 summary: 'Seven tools, their published rates, and the same math applied to each: dollars per second of output, then dollars per second you would actually keep.'

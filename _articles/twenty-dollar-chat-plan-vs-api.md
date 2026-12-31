@@ -1,6 +1,6 @@
 ---
 title: 'A $20 chat plan against the same month on the API: where the break-even sits'
-description: 'Three chat plans cost about $20 a month. Priced on the same vendor''s API, with the assumptions printed, the break-even lands at about 15 exchanges a working day for ChatGPT Plus, 24 for Claude Pro on the model it includes, and 28 for Google''s. The arithmetic, plan by plan, read on 19 December 2026.'
+description: 'Three $20 chat plans priced on the same vendor''s API: break-even at about 15 exchanges a working day for ChatGPT Plus, 24 for Claude Pro, 28 for Google''s.'
 lede: 'A $20 chat plan is not a discount on the API, and the API is not a cheaper version of the plan. They are two prices for the same tokens with different shapes: one flat, one metered. Run the same working day through both and the line where they cross is about 15 exchanges for ChatGPT Plus, 24 for Claude Pro on the model it includes, and 28 for Google AI Pro.'
 source_note: 'ChatGPT, Claude and Google AI plan pages, and the three API pricing pages, all read on 19 December 2026'
 summary: 'A $20 chat plan or the same month on the API? With the assumptions printed, the break-even is about 15 exchanges a working day on ChatGPT Plus, 24 on Claude Pro, and 28 on Google''s.'

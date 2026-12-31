@@ -1,6 +1,6 @@
 ---
 title: 'How to build an AI video workflow on a budget'
-description: 'Six steps that decide what an AI video costs before you generate anything: the delivery tier, the takes, the free allowance and the plan you buy. Every figure from the vendors'' own pages, read on 26 December 2026.'
+description: 'Six steps that decide what an AI video costs before you generate anything: delivery tier, takes, free allowance, and the plan you buy.'
 lede: 'A budget video workflow is not a cheaper tool. It is an order of operations: decide the delivery tier first, count the takes before the clips, and keep the expensive step until last. Get those three right and the same video costs a fifth of what it costs done in the obvious order.'
 source_note: 'Runway plan and credit prices, and Google''s Gemini API video token rates, both read on 26 December 2026'
 summary: 'The same ten-clip video costs $3.50 on the Gemini API at 720p and $14.40 in Runway credits at Standard. The order you work in decides which of those you pay, and retakes decide the rest.'

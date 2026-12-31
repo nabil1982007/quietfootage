@@ -1,6 +1,6 @@
 ---
 title: 'What an image really costs once you count the ones you throw away'
-description: 'The price on the page is per image generated, not per image you keep. With the vendors'' own per-image rates, from three-tenths of a cent to 34 cents, and the arithmetic of a keeper rate. Read on 24 December 2026.'
+description: 'The page price is per image generated, not per image kept. Vendor rates from a third of a cent to 34 cents, and the arithmetic of a keeper rate.'
 lede: 'Every image tool quotes a price per image, and every one of those prices is for an image that might be useless. A one-in-three keeper rate turns four cents into twelve. That single division does more to your bill than the difference between most of these vendors.'
 source_note: 'Replicate, Google Gemini, Ideogram and OpenAI image pricing pages, all read on 24 December 2026'
 summary: 'Per-image prices run from $0.003 on Replicate to $0.34 for an 8K frame on Gemini. Divide by your keeper rate and the ranking can flip: the cheap model at one in twenty costs more than the expensive one at one in two.'

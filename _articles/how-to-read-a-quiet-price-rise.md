@@ -1,6 +1,6 @@
 ---
 title: 'How to read a quiet price rise: the numbers vendors change without saying so'
-description: 'A price rise rarely arrives as an email. Gemini 3.8 Flash is quoted at an introductory rate that ends on 31 December and doubles on 1 January, stated once in the model guide and printed twice on the pricing page. Four shapes to look for, worked through on Google''s own pages and Kling''s membership page, all read on 18 December 2026.'
+description: 'A price rise rarely arrives as an email. Gemini 3.8 Flash doubles on 1 January, stated once in one place and twice in another: four shapes to look for.'
 lede: 'The price rises that get noticed arrive with an email and a paragraph of apology. The ones that cost you money arrive as an introductory rate with an end date, a second number in the same cell, or a unit nobody budgets. Gemini 3.8 Flash is quoted that way today: $0.75 per million input tokens until 31 December, $1.50 after, and the doubling lands in 13 days.'
 source_note: 'Gemini API pricing, the Gemini 3.8 Flash model guide, Google Cloud text-to-speech and Kling membership pages, all read on 18 December 2026'
 summary: 'Gemini 3.8 Flash is quoted at an introductory rate that doubles on 1 January. Four shapes a quiet rise takes, and what the doubling costs on a real job.'

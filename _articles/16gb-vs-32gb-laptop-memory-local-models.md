@@ -1,6 +1,6 @@
 ---
 title: '16GB or 32GB of laptop memory: what each size actually runs'
-description: 'Model sizes from Ollama''s own tag pages, and Apple''s memory bandwidth figures, turned into the only two questions that matter: what fits in 16GB, and whether the second 16GB makes anything faster. Read on 21 December 2026.'
+description: 'Ollama''s own model sizes and Apple''s memory bandwidth, turned into two questions: what fits in 16GB, and whether the second 16GB buys any speed.'
 lede: 'The second 16GB of memory does not make a local model faster. It decides which models you can load at all, and every model it unlocks runs slower than the small one you were already running. The sizes below are the vendors'' own, and the arithmetic is printed so you can redo it with your machine.'
 source_note: 'Ollama model tag pages and Apple''s MacBook Pro specifications, read on 21 December 2026'
 summary: 'What 16GB and 32GB actually fit, from Ollama''s published model sizes and Apple''s bandwidth figures: 16GB stops at about a 14B model at 4-bit, 32GB reaches 32B, and the bigger model runs at a third of the speed.'

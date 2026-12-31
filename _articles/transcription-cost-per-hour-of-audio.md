@@ -1,6 +1,6 @@
 ---
 title: 'What an hour of transcription actually costs'
-description: 'Four vendors publish their speech-to-text rates in three different units. Converted to the same hour of audio, the same job runs from 15 cents to $2.04. The vendors'' own figures, read on 25 December 2026.'
+description: 'Four vendors publish speech-to-text in three different units. Converted to the same hour, the same job runs from 15 cents to $2.04.'
 lede: 'Transcription is priced per minute, per hour, or per second of audio, depending on which vendor you ask, which makes the pages hard to compare at a glance. Put them all on one hour and the spread is more than thirteen to one, before a single add-on.'
 source_note: 'Deepgram, AssemblyAI, Google Cloud Speech-to-Text and OpenAI pricing pages, all read on 25 December 2026'
 summary: 'Per hour of audio: AssemblyAI $0.15 to $2.04 on OpenAI, with Deepgram in the middle and Google ranging from $0.18 to $0.96 depending on volume and mode. Diarization and keyterms add up to another $0.12 an hour.'

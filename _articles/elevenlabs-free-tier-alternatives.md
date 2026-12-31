@@ -1,6 +1,6 @@
 ---
 title: 'ElevenLabs free tier and the free alternatives worth using'
-description: 'ElevenLabs'' free plan gives 10,000 credits a month, about ten minutes of speech, and no commercial licence. Here is what that means in practice, and three alternatives with published prices per million characters.'
+description: 'ElevenLabs'' free plan gives 10,000 credits a month, about ten minutes of speech, with no commercial licence. Three alternatives with published prices.'
 lede: 'ElevenLabs'' free plan gives you 10,000 credits a month, which is about ten minutes of speech, and a licence that forbids commercial use. That second part is the one that matters. If the voice is going into a monetised video, the free tier is a test drive, not a plan. Three API services will do the same job for cents per video.'
 source_note: 'ElevenLabs and the alternatives'' own pages, read on 13 December 2026'
 summary: 'What the free plan''s licence allows, what a minute of speech costs on each plan, and three cheaper APIs with published rates.'

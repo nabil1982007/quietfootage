@@ -1,6 +1,6 @@
 ---
 title: 'What a team seat actually costs per person'
-description: 'Four per-seat plans read today, and the number that decides the bill is not the seat price. It is the number of seats you are allowed to buy, the term you have to sign, and what the seat includes before you start paying for usage.'
+description: 'The number that decides a per-seat bill is not the seat price. It is how many seats you may buy, the term you sign, and what the seat includes.'
 lede: 'A seat price is easy to read: $20 per user per month. The number that decides what you actually pay is printed somewhere else on the same page, and it is usually the minimum seat count. A five-person team can pay $1,200 a year for the same nominal $20 seat, or $4,800, depending on which plan it picks.'
 source_note: 'ChatGPT, Claude, GitHub Copilot and Google Workspace pricing pages, all read on 28 December 2026'
 summary: 'Two vendors sell the same $20 seat with different floors: one seat minimum, two, or twenty. What the seat price hides, and the arithmetic for a small team on annual billing.'

@@ -1,6 +1,6 @@
 ---
-title: 'What a finished minute of text to speech costs: ElevenLabs, Google and Amazon Polly'
-description: 'ElevenLabs sells subscriptions, Google and Amazon sell characters. Put three published price lists on the same unit and the cheapest neural voice costs about one and a half cents a minute, against seventeen for ElevenLabs.'
+title: 'What a finished minute of text to speech costs on each vendor''s plans'
+description: 'ElevenLabs sells subscriptions, Google and Amazon sell characters. On one unit, a neural minute costs about 1.6 cents against 17 for ElevenLabs.'
 lede: 'Three vendors, one unit: dollars per minute of audio you can publish. ElevenLabs sells subscriptions, Google and Amazon sell characters. Put the three published lists on the same line and the gap is not small. A neural minute from Google or Amazon costs about one and a half cents. The cheapest paid ElevenLabs minute costs about seventeen.'
 source_note: 'Three vendor pricing pages, read on 14 December 2026'
 summary: 'Three vendors on one unit. Neural narration from Google or Amazon is about $0.016 a minute, the cheapest paid ElevenLabs minute is about $0.17, and the plan ladder decides what you actually pay.'
@@ -48,6 +48,7 @@ image_h: 746
 <p>ElevenLabs' own comparison table prints the same arithmetic, as a footnote to each plan: about $0.36 for an extra minute on the free plan, $0.20 on Starter, $0.18 on Creator, $0.17 from Pro upward. Our numbers agree, which is worth saying because it is rare that a vendor's summary line survives the division.</p>
 
 <h2>The subscription ladder is where the money goes</h2>
+<p>This piece prices each vendor's published plans: ElevenLabs' creative tiers, and the per-character list prices Google and Amazon publish. The API side of the same question, where ElevenLabs' plan allowances and Google's token pricing give different numbers for the same minute, is worked through in <a href="what-a-minute-of-generated-speech-costs.html">what a minute of generated speech costs</a>, written on 31 December 2026.</p>
 <p>The per-minute rate flattens at Pro and never improves again. What changes with each step is how many characters you are allowed to buy in one go, and the steps are wide: from Creator's 121,000 to Pro's 600,000 is $77 a month, and from Pro to Scale's 1,800,000 is another $200.</p>
 <p>So the plan decides the bill, not the script. If you need one million characters a month, the cheapest published ElevenLabs plan that covers it is Scale at $299, and you have bought 1.8 million credits to use one million. At the plan's own rate, the million characters you use are worth about $166. The other $133 buys an allowance you will not touch.</p>
 <p>ElevenLabs does sell pay-as-you-go top-ups, and its page says they expire twelve months after purchase. It does not print a top-up rate on the pricing page, so I cannot price that route from the page. If you are close to a plan boundary, that is the number to ask their sales team for.</p>

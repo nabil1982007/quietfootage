@@ -1,6 +1,6 @@
 ---
 title: 'Is Veo 3 free? What Google Flow actually gives you'
-description: 'Veo is not free, but Google Flow''s free tier is real: 50 credits a day, what those credits buy at each resolution, what the paid plans cost per second, and why the Veo 3.1 previews in the Gemini API are gone.'
+description: 'Veo is not free, but Flow''s free tier is real: 50 credits a day, what they buy at each resolution, and what the paid plans cost per second.'
 lede: 'No. Veo is a paid model, and the free tier people mean when they ask is Google Flow''s daily credit allowance. That allowance is real, it is small, and it is worth understanding before you plan anything around it: 50 credits a day, which is about sixteen seconds of 720p video, or five eight-second clips on the cheapest model.'
 source_note: 'Google''s own pages, read on 13 December 2026'
 summary: 'Fifty credits a day, what that buys at each resolution, and the state of Veo after the Gemini API previews were shut down.'

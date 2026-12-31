@@ -1,6 +1,6 @@
 ---
 title: 'A 1M-token context window is not a million tokens of room'
-description: 'What the context number on a model page actually limits, from the vendors'' own documentation: one budget shared with the answer on Gemini 4, separate budgets on Gemini 3, a 100K surcharge on one Claude model, and a cost that grows with every turn. Read on 22 December 2026.'
+description: 'What the context number on a model page limits: one budget shared with the answer, separate budgets, a surcharge on one model, a cost that grows each turn.'
 lede: 'The context window is not a bucket you fill with documents. It is the whole request: your instructions, your tool definitions, every image, the model''s own thinking, and the answer it is about to write. On Google''s newest models that last part comes out of the same million tokens, which is not how the previous generation worked.'
 source_note: 'Anthropic context window documentation and pricing, and Google Gemini long-context documentation and pricing, all read on 22 December 2026'
 summary: 'The context number is a ceiling on the whole request, not a container for your document. Gemini 4 shares its million with thinking and output, Gemini 3 keeps a separate 64K output budget, and Claude Haiku 5.5 charges five times more above 100K.'

@@ -1,6 +1,6 @@
 ---
 title: 'What a minute of generated speech costs'
-description: 'Three vendors, three billing units, one finished minute. ElevenLabs charges per 1,000 characters, Google and Amazon per character or per token, and the two published characters-per-minute ratios disagree by 39%. All rates read on 31 December 2026.'
+description: 'Three vendors, three billing units, one finished minute. The two published characters-per-minute ratios disagree by 39%, and one price doubles tomorrow.'
 lede: 'Every text-to-speech page quotes a price in the unit it bills in, and none of those units is a minute. ElevenLabs sells 1,000 characters. Google sells single characters, and for its newest models, audio tokens. Amazon sells a million characters at a time. Converting them to the thing you actually pay for, a minute of finished audio, takes one number that two of the three vendors publish and disagree about.'
 source_note: 'ElevenLabs API pricing, Google Cloud Text-to-Speech pricing and Amazon Polly pricing, all read on 31 December 2026'
 summary: 'Three vendors bill speech in characters or tokens, and the two published characters-per-minute ratios disagree by 39%. What a finished minute costs on each, and the price that doubles tomorrow.'

@@ -1,6 +1,6 @@
 ---
 title: 'A used RTX 3090 at home against the same card rented by the hour'
-description: 'Runpod rents an RTX 3090 for $0.50 an hour. A used one costs about $700, plus electricity. Here is the break-even, in hours of generation per day, and the two inputs that flip it.'
+description: 'Runpod rents an RTX 3090 for $0.50 an hour; a used one costs about $700 plus power. The break-even in hours a day, and the inputs that flip it.'
 lede: 'Runpod rents an RTX 3090 by the second for $0.50 an hour. A used one costs about $700 and draws real power. Same silicon on both sides, so for once the hourly comparison is honest: no "the cloud is faster" fudge, no benchmark I did not run. The question is only how many hours a day you use it.'
 source_note: 'Rental rates and electricity prices read on 15 December 2026'
 summary: 'Same silicon on both sides, so the hourly rate can be compared directly: $0.50 an hour rented against about $0.16 to $0.70 owned, depending on how many hours a day it actually runs.'

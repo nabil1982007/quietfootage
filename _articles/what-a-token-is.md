@@ -1,6 +1,6 @@
 ---
 title: 'What a token is, and how text turns into a bill'
-description: 'A token is not a word. OpenAI''s own documentation puts it at about four characters, and the same text costs different amounts on different models. Here is how the counters work and what a real job costs on nine of them.'
+description: 'A token is not a word: about four characters by OpenAI''s own count. How the counters work, and what the same job costs on nine models.'
 lede: 'Every AI bill is written in tokens, and almost nobody knows what one is. It is not a word. OpenAI''s own documentation describes it as a piece of text that can be a character, part of a word, a whole word or a punctuation mark, and prices it by the million. Once you know how the counter works, the invoice stops being mysterious.'
 source_note: 'Three vendors'' pricing pages and OpenAI''s token documentation, read on 17 December 2026'
 summary: 'One token is about four characters, output costs five times input, and the same summarising job ranges from $0.0002 to $0.019 depending on the model. The counters, in plain English.'

@@ -59,6 +59,8 @@ image_h: 440
 
 <p>Two things fall out of that column. The first is the spread: the cheapest tier here is about a twenty-fourth of the most expensive, for the same minute of audio, before anyone has listened to it. The second is that the two headline prices people compare, ElevenLabs' $0.08 and Google's $30 per million characters, are not the same kind of number at all. One is a per-thousand rate on a page that converts at 1,000 characters a minute; the other is a per-million rate on a page that publishes no ratio.</p>
 
+<p>One reconciliation, because this site has priced ElevenLabs before. <a href="tts-cost-per-finished-minute.html">The 14 December piece on finished minutes</a> put ElevenLabs at $0.17 to $0.20 a minute. That was the creative plans on elevenlabs.io/pricing, where a credit covers every product on the platform and Starter buys 30,000 of them for $6. This table uses the API page, where the same $6 plan includes 10,000 characters of text to speech and the rate is $0.08 per 1,000 characters. Two products, two ladders, both printed by the vendor on the same day.</p>
+
 <p>Google's character prices in that table use my 1,000-characters-a-minute conversion. At Amazon's 720, Chirp 3 HD falls to $0.022 a minute, Neural2 to $0.0115 and Standard to $0.0029. The Polly rows already use Amazon's own ratio, so they do not move.</p>
 
 <h2 id="tomorrow">The one that doubles tomorrow</h2>
